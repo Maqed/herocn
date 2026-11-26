@@ -1,6 +1,4 @@
-import { blocks } from "@/registry/registry-blocks";
-import { hooks } from "@/registry/registry-hooks";
-import { ui } from "@/registry/registry-ui";
+import { registry } from "@/registry";
 import { getRegistryItem } from "./registry";
 
 export async function getPackage(name: string) {
@@ -13,6 +11,17 @@ export async function getPackage(name: string) {
 	return item;
 }
 
+// These have dedicated routes in src/app/r/<name>.json.
+const STATIC_ROUTES = new Set(["index", "style", "ui", "registry"]);
+
+// Every item listed in registry.json must be served at /r/{name}.json,
+// otherwise the static export 404s and registry health checks fail.
 export async function getAllPackageNames(): Promise<string[]> {
-	return [...ui, ...hooks, ...blocks].map((item) => item.name);
+	return [
+		...new Set(
+			registry.items
+				.map((item) => item.name)
+				.filter((name) => !STATIC_ROUTES.has(name)),
+		),
+	];
 }

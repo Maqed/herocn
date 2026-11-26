@@ -253,28 +253,6 @@ export const Index: Record<string, any> = {
       return { default: mod.default || mod[exportName] }
     }),
   },
-  "breadcrumb": {
-    name: "breadcrumb",
-    type: "registry:ui",
-    description: undefined,
-    dependencies: ["@base-ui/react","lucide-react"],
-    devDependencies: undefined,
-    registryDependencies: undefined,
-    css: undefined,
-    cssVars: undefined,
-    categories: undefined,
-    meta: undefined,
-    files: [{
-      path: "src/registry/new-york-v4/ui/breadcrumb.tsx",
-      type: "registry:ui",
-      target: undefined
-    }],
-    component: React.lazy(async () => {
-      const mod = await import("@/registry/new-york-v4/ui/breadcrumb.tsx")
-      const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
-      return { default: mod.default || mod[exportName] }
-    }),
-  },
   "bubble": {
     name: "bubble",
     type: "registry:ui",
@@ -803,28 +781,6 @@ export const Index: Record<string, any> = {
       return { default: mod.default || mod[exportName] }
     }),
   },
-  "sheet": {
-    name: "sheet",
-    type: "registry:ui",
-    description: undefined,
-    dependencies: ["@base-ui/react","lucide-react"],
-    devDependencies: undefined,
-    registryDependencies: ["@herocn/button"],
-    css: undefined,
-    cssVars: undefined,
-    categories: undefined,
-    meta: undefined,
-    files: [{
-      path: "src/registry/new-york-v4/ui/sheet.tsx",
-      type: "registry:ui",
-      target: undefined
-    }],
-    component: React.lazy(async () => {
-      const mod = await import("@/registry/new-york-v4/ui/sheet.tsx")
-      const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
-      return { default: mod.default || mod[exportName] }
-    }),
-  },
   "input": {
     name: "input",
     type: "registry:ui",
@@ -1173,28 +1129,6 @@ export const Index: Record<string, any> = {
     }],
     component: React.lazy(async () => {
       const mod = await import("@/registry/new-york-v4/ui/switch.tsx")
-      const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
-      return { default: mod.default || mod[exportName] }
-    }),
-  },
-  "checkbox": {
-    name: "checkbox",
-    type: "registry:ui",
-    description: undefined,
-    dependencies: ["@base-ui/react"],
-    devDependencies: undefined,
-    registryDependencies: undefined,
-    css: {"@utility focus-ring":{"@apply ring-2 ring-ring ring-offset-2 ring-offset-background outline-none":{}},"@utility invalid-field-ring":{"@apply outline-1 outline-destructive outline-solid":{}},"@utility invalid-field-ring-focus":{"@apply ring-2 outline-none ring-destructive ring-offset-0":{}}},
-    cssVars: undefined,
-    categories: undefined,
-    meta: undefined,
-    files: [{
-      path: "src/registry/new-york-v4/ui/checkbox.tsx",
-      type: "registry:ui",
-      target: undefined
-    }],
-    component: React.lazy(async () => {
-      const mod = await import("@/registry/new-york-v4/ui/checkbox.tsx")
       const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
       return { default: mod.default || mod[exportName] }
     }),
@@ -1749,28 +1683,6 @@ export const Index: Record<string, any> = {
     }],
     component: React.lazy(async () => {
       const mod = await import("@/registry/new-york-v4/examples/aspect-ratio-square.tsx")
-      const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
-      return { default: mod.default || mod[exportName] }
-    }),
-  },
-  "aspect-ratio-rtl": {
-    name: "aspect-ratio-rtl",
-    type: "registry:example",
-    description: undefined,
-    dependencies: undefined,
-    devDependencies: undefined,
-    registryDependencies: ["@herocn/aspect-ratio"],
-    css: undefined,
-    cssVars: undefined,
-    categories: undefined,
-    meta: undefined,
-    files: [{
-      path: "src/registry/new-york-v4/examples/aspect-ratio-rtl.tsx",
-      type: "registry:example",
-      target: undefined
-    }],
-    component: React.lazy(async () => {
-      const mod = await import("@/registry/new-york-v4/examples/aspect-ratio-rtl.tsx")
       const exportName = Object.keys(mod).find(key => typeof mod[key] === 'function' || typeof mod[key] === 'object') || item.name
       return { default: mod.default || mod[exportName] }
     }),

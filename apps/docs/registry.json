@@ -741,20 +741,6 @@
       }
     },
     {
-      "name": "breadcrumb",
-      "type": "registry:ui",
-      "dependencies": [
-        "@base-ui/react",
-        "lucide-react"
-      ],
-      "files": [
-        {
-          "path": "src/registry/new-york-v4/ui/breadcrumb.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "bubble",
       "type": "registry:ui",
       "dependencies": [
@@ -1303,23 +1289,6 @@
       }
     },
     {
-      "name": "sheet",
-      "type": "registry:ui",
-      "dependencies": [
-        "@base-ui/react",
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "@herocn/button"
-      ],
-      "files": [
-        {
-          "path": "src/registry/new-york-v4/ui/sheet.tsx",
-          "type": "registry:ui"
-        }
-      ]
-    },
-    {
       "name": "input",
       "type": "registry:ui",
       "dependencies": [
@@ -1727,30 +1696,6 @@
       "files": [
         {
           "path": "src/registry/new-york-v4/ui/switch.tsx",
-          "type": "registry:ui"
-        }
-      ],
-      "css": {
-        "@utility focus-ring": {
-          "@apply ring-2 ring-ring ring-offset-2 ring-offset-background outline-none": {}
-        },
-        "@utility invalid-field-ring": {
-          "@apply outline-1 outline-destructive outline-solid": {}
-        },
-        "@utility invalid-field-ring-focus": {
-          "@apply ring-2 outline-none ring-destructive ring-offset-0": {}
-        }
-      }
-    },
-    {
-      "name": "checkbox",
-      "type": "registry:ui",
-      "dependencies": [
-        "@base-ui/react"
-      ],
-      "files": [
-        {
-          "path": "src/registry/new-york-v4/ui/checkbox.tsx",
           "type": "registry:ui"
         }
       ],
@@ -2315,19 +2260,6 @@
       "files": [
         {
           "path": "src/registry/new-york-v4/examples/aspect-ratio-square.tsx",
-          "type": "registry:example"
-        }
-      ]
-    },
-    {
-      "name": "aspect-ratio-rtl",
-      "type": "registry:example",
-      "registryDependencies": [
-        "@herocn/aspect-ratio"
-      ],
-      "files": [
-        {
-          "path": "src/registry/new-york-v4/examples/aspect-ratio-rtl.tsx",
           "type": "registry:example"
         }
       ]

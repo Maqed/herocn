@@ -119,17 +119,6 @@ export const examples: Registry["items"] = [
 		],
 	},
 	{
-		name: "aspect-ratio-rtl",
-		type: "registry:example",
-		registryDependencies: [getRegistryItemInstallationAlias("aspect-ratio")],
-		files: [
-			{
-				path: "examples/aspect-ratio-rtl.tsx",
-				type: "registry:example",
-			},
-		],
-	},
-	{
 		name: "card-demo",
 		type: "registry:example",
 		registryDependencies: [

@@ -252,17 +252,6 @@ export const ui: Registry["items"] = [
 		},
 	},
 	{
-		name: "breadcrumb",
-		type: "registry:ui",
-		dependencies: ["@base-ui/react", "lucide-react"],
-		files: [
-			{
-				path: "ui/breadcrumb.tsx",
-				type: "registry:ui",
-			},
-		],
-	},
-	{
 		name: "bubble",
 		type: "registry:ui",
 		dependencies: ["@base-ui/react", "class-variance-authority"],
@@ -725,18 +714,6 @@ export const ui: Registry["items"] = [
 		},
 	},
 	{
-		name: "sheet",
-		type: "registry:ui",
-		dependencies: ["@base-ui/react", "lucide-react"],
-		registryDependencies: [getRegistryItemInstallationAlias("button")],
-		files: [
-			{
-				path: "ui/sheet.tsx",
-				type: "registry:ui",
-			},
-		],
-	},
-	{
 		name: "input",
 		type: "registry:ui",
 		dependencies: ["@base-ui/react"],
@@ -1070,23 +1047,6 @@ export const ui: Registry["items"] = [
 		files: [
 			{
 				path: "ui/switch.tsx",
-				type: "registry:ui",
-			},
-		],
-		css: {
-			"@utility focus-ring": css["@utility focus-ring"],
-			"@utility invalid-field-ring": css["@utility invalid-field-ring"],
-			"@utility invalid-field-ring-focus":
-				css["@utility invalid-field-ring-focus"],
-		},
-	},
-	{
-		name: "checkbox",
-		type: "registry:ui",
-		dependencies: ["@base-ui/react"],
-		files: [
-			{
-				path: "ui/checkbox.tsx",
 				type: "registry:ui",
 			},
 		],

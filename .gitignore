@@ -56,3 +56,9 @@ coverage
 .cache
 tmp
 temp
+
+# Skill eval runs (skill-creator)
+packages/skills/*-workspace/
+
+# Python
+__pycache__/

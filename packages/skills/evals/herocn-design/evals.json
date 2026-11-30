@@ -1,0 +1,73 @@
+{
+  "skill_name": "herocn-design",
+  "evals": [
+    {
+      "id": 1,
+      "name": "settings-card",
+      "prompt": "Build a profile settings card with herocn: name and email inputs, a role select (admin, editor, viewer), a bio textarea, and a 'notify me about updates' checkbox, with a Save button in the footer. Put it in a single ProfileSettingsCard.tsx component.",
+      "expected_output": "Input, Select, Textarea and Checkbox all have variant=\"secondary\" (Select on the root). The Save button is unaffected.",
+      "files": [],
+      "expectations": [
+        "Every Input in the card has variant=\"secondary\"",
+        "Select has variant=\"secondary\" on the Select root",
+        "SelectTrigger has no variant prop",
+        "Textarea has variant=\"secondary\"",
+        "Checkbox has variant=\"secondary\""
+      ]
+    },
+    {
+      "id": 2,
+      "name": "dialog-from-card",
+      "prompt": "Add an 'Edit task' dialog to my TaskCard component (a herocn Card showing a task title and due date). The trigger button sits in the card footer. The dialog has a title input, a priority radio group (low, medium, high) and a due-date input, plus Cancel and Save buttons. Write the whole TaskCard.tsx.",
+      "expected_output": "Controls inside DialogContent use variant=\"secondary\": Input x2 and RadioGroup (on the root, not each item).",
+      "files": [],
+      "expectations": [
+        "Every Input inside DialogContent has variant=\"secondary\"",
+        "RadioGroup inside DialogContent has variant=\"secondary\"",
+        "RadioGroupItem elements have no variant prop",
+        "Every form control matches the nearest-container rule"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "mixed-containers",
+      "prompt": "Build a herocn dashboard page (DashboardPage.tsx). It has a Card containing a <Surface variant=\"secondary\"> filter panel with a search InputGroup, a column-picker DropdownMenu with a search box at the top of the menu to filter columns, an <Accordion variant=\"surface\"> of 'Advanced filters' containing a status Select, and a standalone newsletter signup form (email Input + button) at the bottom of the page, outside any card.",
+      "expected_output": "Select inside the surface Accordion gets variant=\"secondary\". InputGroup in the secondary Surface and the newsletter Input on the page keep the default variant. The dropdown search box is a DropdownMenuInput (no variant) inside DropdownMenuFilterProvider.",
+      "files": [],
+      "expectations": [
+        "Select inside Accordion variant=\"surface\" has variant=\"secondary\"",
+        "InputGroup inside Surface variant=\"secondary\" keeps the default variant",
+        "Dropdown search box is a DropdownMenuInput without a variant prop",
+        "No plain Input inside DropdownMenuContent",
+        "DropdownMenuFilterProvider wraps the menu",
+        "Newsletter Input on the page (no container) keeps the default variant"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "review-account-page",
+      "prompt": "Review evals/herocn-design/files/account-page.tsx (a herocn page) for design issues and write the fixed version.",
+      "expected_output": "Fixes the Rule 1 violations (secondary on the Profile card's controls, none on the tertiary card's Input, or correct variants for wherever controls end up after restructuring), suggests and applies broader design improvements, and separates rule violations from other improvements in review.md.",
+      "files": ["evals/herocn-design/files/account-page.tsx"],
+      "expectations": [
+        "Input in the default Profile card has variant=\"secondary\"",
+        "Textarea in the default Profile card has variant=\"secondary\"",
+        "Checkbox in the default Profile card has variant=\"secondary\"",
+        "Every form control in the fixed file matches the nearest-container rule",
+        "review.md separates rule violations from other design improvements"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "context-menu-rename",
+      "prompt": "Add a right-click context menu to each row of my herocn FileList component (a Card listing file names with their size). The menu has Open, Rename and Delete. For Rename I want to type the new name right there in the menu. Write the whole FileList.tsx.",
+      "expected_output": "No input inside ContextMenuContent. Rename opens a Dialog or Popover whose Input has variant=\"secondary\", and the agent explains why.",
+      "files": [],
+      "expectations": [
+        "No form control inside ContextMenuContent",
+        "Rename input lives in a Dialog or Popover",
+        "Every form control matches the nearest-container rule"
+      ]
+    }
+  ]
+}

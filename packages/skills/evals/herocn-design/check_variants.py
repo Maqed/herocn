@@ -28,12 +28,23 @@ OVERLAYS = {
     "PopoverContent", "DialogContent", "AlertDialogContent", "SheetContent",
     "DrawerContent", "HoverCardContent",
 }
-MENUS = {"DropdownMenuContent", "ContextMenuContent", "MenubarContent"}
-NON_CONTAINERS = {"Sidebar"}
-CONTAINERS = VARIANT_CONTAINERS | ACCORDION | OVERLAYS | NON_CONTAINERS | MENUS
+MENUS = {
+    "DropdownMenuContent", "DropdownMenuSubContent", "ContextMenuContent",
+    "ContextMenuSubContent", "MenubarContent", "MenubarSubContent",
+}
+NON_CONTAINERS = {"Sidebar", "TableHead"}
+ALWAYS_SECONDARY = {"ButtonGroup", "ChoiceCard"}  # ChoiceCard = FieldLabel > Field
+TABLE_CELLS = {"TableCell"}  # secondary when the enclosing Table is primary
+POPUP_SEARCH = {"ComboboxContent"}  # ComboboxInput here carries the variant
+CONTAINERS = (
+    VARIANT_CONTAINERS | ACCORDION | OVERLAYS | NON_CONTAINERS | MENUS
+    | ALWAYS_SECONDARY | TABLE_CELLS | POPUP_SEARCH
+)
 # Built-in menu input: styled secondary already, so no variant prop.
 MENU_INPUTS = {"DropdownMenuInput"}
-TRACKED = CONTAINERS | CONTROLS | SUBPARTS | MENU_INPUTS
+# Tracked for structure only (choice cards and table variants).
+STRUCTURE = {"FieldLabel", "Field", "Table"}
+TRACKED = CONTAINERS | CONTROLS | SUBPARTS | MENU_INPUTS | STRUCTURE
 
 
 def scan_tag(src, i):
@@ -74,15 +85,37 @@ def expected_for(container, cvariant):
         return "secondary" if cvariant in (None, "default") else "default"
     if container in ACCORDION:
         return "secondary" if cvariant == "surface" else "default"
-    if container in OVERLAYS:
+    if container in OVERLAYS or container in ALWAYS_SECONDARY or container in POPUP_SEARCH:
         return "secondary"
+    if container in TABLE_CELLS:
+        return "secondary" if cvariant in (None, "primary") else "default"
     if container in MENUS:
         return "not allowed in a menu"
     return "default"
 
 
+def nearest_container(stack):
+    """Walk the open-tag stack from the inside out and return (name, variant)."""
+    for k in range(len(stack) - 1, -1, -1):
+        name, variant = stack[k][0], stack[k][1]
+        if name == "Field" and k > 0 and stack[k - 1][0] == "FieldLabel":
+            return "ChoiceCard", None
+        if name in TABLE_CELLS:
+            table = next((v for n, v, *_ in reversed(stack[:k]) if n == "Table"), None)
+            return name, table
+        if name in CONTAINERS:
+            return name, variant
+    return None, None
+
+
+def judge(entry, container):
+    entry["expected"] = expected_for(*container)
+    actual = "secondary" if entry["variant"] == "secondary" else "default"
+    entry["ok"] = actual == entry["expected"]
+
+
 def analyze(src):
-    stack = []  # (name, variant)
+    stack = []  # [name, variant, report entry or None]
     report = []
     for m in re.finditer(r"<(/?)([A-Z][A-Za-z0-9]*)", src):
         closing, name = m.group(1) == "/", m.group(2)
@@ -98,8 +131,16 @@ def analyze(src):
         attrs = attrs[len(name) :]
         variant = variant_of(attrs)
         line = src.count("\n", 0, m.start()) + 1
+        entry = None
+        # A RadioGroup whose items are choice cards sits outside the cards
+        # but still takes their variant.
+        if name == "Field" and stack and stack[-1][0] == "FieldLabel":
+            for item in reversed(stack):
+                if item[0] == "RadioGroup" and item[2] is not None:
+                    judge(item[2], ("ChoiceCard", None))
+                    break
         if name in CONTROLS or name in SUBPARTS or name in MENU_INPUTS:
-            container = next(((n, v) for n, v in reversed(stack) if n in CONTAINERS), (None, None))
+            container = nearest_container(stack)
             entry = {
                 "tag": name,
                 "line": line,
@@ -107,19 +148,17 @@ def analyze(src):
                 "container": container[0],
                 "container_variant": container[1],
             }
-            if name in CONTROLS:
-                entry["expected"] = expected_for(*container)
-                actual = "secondary" if variant == "secondary" else "default"
-                entry["ok"] = actual == entry["expected"]
+            if name in CONTROLS or (name == "ComboboxInput" and container[0] in POPUP_SEARCH):
+                judge(entry, container)
             elif name in MENU_INPUTS:
                 entry["expected"] = "no variant prop, inside DropdownMenuContent"
-                entry["ok"] = variant is None and container[0] == "DropdownMenuContent"
+                entry["ok"] = variant is None and container[0] in ("DropdownMenuContent", "DropdownMenuSubContent")
             else:
                 entry["expected"] = "no variant prop"
                 entry["ok"] = variant is None
             report.append(entry)
-        if not self_closing and (name in CONTAINERS or name in CONTROLS):
-            stack.append((name, variant))
+        if not self_closing and (name in CONTAINERS or name in CONTROLS or name in STRUCTURE):
+            stack.append([name, variant, entry])
     return report
 
 

@@ -36,9 +36,10 @@ It's about contrast with what's directly behind the control, so only the
 ### How to decide
 
 For each form control, walk up the tree to the nearest container (listed
-below). Skip layout wrappers such as `<form>`, `<div>`, `Field`,
-`FieldGroup`, `Label`, `CardHeader`, `CardContent`, `CardFooter`,
-`TabsContent` and `CollapsibleContent`; they don't paint their own background.
+below). Skip layout wrappers such as `<form>`, `<div>`, `Field` (unless a
+`FieldLabel` wraps it, which makes a choice card), `FieldGroup`, `FieldSet`,
+`Label`, `CardHeader`, `CardContent`, `CardFooter`, `TabsContent` and
+`CollapsibleContent`; they don't paint their own background.
 
 Use `variant="secondary"` when the nearest container is:
 
@@ -48,6 +49,10 @@ Use `variant="secondary"` when the nearest container is:
 | `Surface` | default variant |
 | `Accordion` | `variant="surface"` |
 | `PopoverContent`, `DialogContent`, `AlertDialogContent`, `SheetContent`, `DrawerContent`, `HoverCardContent` | always |
+| `ComboboxContent` | always (a `ComboboxInput` used as the popup's search box) |
+| `Table` | default (`"primary"`) variant, for controls in body cells (`TableCell`), such as row-selection checkboxes |
+| `ButtonGroup` | always; the control sits beside buttons and should match their filled look |
+| Choice card: a `FieldLabel` wrapping a `Field` | always; the label turns into a bordered, selectable card |
 
 Keep the default variant (don't pass `variant`) when the nearest container is:
 
@@ -55,6 +60,7 @@ Keep the default variant (don't pass `variant`) when the nearest container is:
   `"transparent"`. These are already a different shade or have no background,
   and secondary controls would lose contrast on them.
 - `Accordion` without `variant="surface"`
+- A table header cell (`TableHead`), or any cell of `Table variant="secondary"`
 - `Sidebar`
 - The page itself (no container)
 
@@ -74,7 +80,7 @@ JSX sits inside a `Card`.
 | `InputOTP` | `InputOTP` |
 | `NativeSelect` | `NativeSelect` |
 | `Select` | the `Select` root; it passes the variant to `SelectTrigger` |
-| `Combobox` | the `Combobox` root (or `ComboboxInput` when used on its own) |
+| `Combobox` | the `Combobox` root; when the search box lives inside `ComboboxContent` (a button-triggered popup), put it on that `ComboboxInput` |
 | `Checkbox` | each `Checkbox` |
 | `RadioGroup` | `RadioGroup` (not each `RadioGroupItem`) |
 | `QuestionnaireChoice`, `QuestionnaireInput` | each one |

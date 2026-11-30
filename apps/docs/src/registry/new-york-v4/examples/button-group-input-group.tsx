@@ -28,7 +28,7 @@ export default function ButtonGroupInputGroup() {
 				</Button>
 			</ButtonGroup>
 			<ButtonGroup>
-				<InputGroup>
+				<InputGroup variant="secondary">
 					<InputGroupInput
 						placeholder={
 							voiceEnabled ? "Record and send audio..." : "Send a message..."

@@ -3,8 +3,6 @@ export const cssVars = {
 		"--snow": "oklch(0.9911 0 0)",
 		"--eclipse": "oklch(0.2103 0.0059 285.89)",
 		"--radius": "0.5rem",
-		// Used by the `pressible` utility.
-		"--ease-smooth": "cubic-bezier(0.22, 1, 0.36, 1)",
 		"--background": "oklch(0.9702 0 0)",
 		"--foreground": "oklch(0.141 0.005 285.823)",
 		"--card": "var(--surface)",
@@ -193,7 +191,7 @@ export const cssVars = {
 export const css = {
 	"@utility pressible": {
 		transition:
-			"transform 250ms var(--ease-smooth), background-color 100ms var(--ease-out), box-shadow 100ms var(--ease-out)",
+			"transform 250ms ease, background-color 100ms var(--ease-out), box-shadow 100ms var(--ease-out)",
 		"@apply transform-gpu motion-reduce:transition-none active:scale-[0.97] aria-expanded:scale-[0.97]":
 			{},
 	},

@@ -22,8 +22,16 @@ export interface RegistryItem {
     dark?: Record<string, string>;
     theme?: Record<string, string>;
   };
-  css?: string;
+  css?: CssObject;
   files?: RegistryFile[];
+}
+
+/**
+ * shadcn registry `css` shape: nested rules keyed by selector / at-rule,
+ * with string values for declarations and `"@apply …": {}` for applies.
+ */
+export interface CssObject {
+  [key: string]: string | CssObject;
 }
 
 export interface SearchResult {

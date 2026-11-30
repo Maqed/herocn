@@ -3,7 +3,7 @@ export const cssVars = {
 		"--snow": "oklch(0.9911 0 0)",
 		"--eclipse": "oklch(0.2103 0.0059 285.89)",
 		"--radius": "0.5rem",
-		// Used by the `pressible` utility; same curve the docs site defines in global.css.
+		// Used by the `pressible` utility.
 		"--ease-smooth": "cubic-bezier(0.22, 1, 0.36, 1)",
 		"--background": "oklch(0.9702 0 0)",
 		"--foreground": "oklch(0.141 0.005 285.823)",

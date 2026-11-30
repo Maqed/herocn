@@ -8,10 +8,9 @@ import { hooks } from "./registry-hooks";
 import { ui } from "./registry-ui";
 import { css, cssVars } from "./shared";
 
-// The shadcn CLI adds the `--` prefix to cssVars keys itself, so keys that already
-// carry it install as `--radius: var(----radius)` inside `@theme inline`.
 type CssVars = NonNullable<RegistryItem["cssVars"]>;
 
+// The shadcn CLI adds the `--` prefix to cssVars keys itself.
 const toRegistryCssVars = (vars: CssVars): CssVars =>
 	Object.fromEntries(
 		Object.entries(vars).map(([scope, entries]) => [
@@ -24,9 +23,6 @@ const toRegistryCssVars = (vars: CssVars): CssVars =>
 			),
 		]),
 	);
-
-const withRegistryCssVars = <T extends { cssVars?: CssVars }>(item: T): T =>
-	item.cssVars ? { ...item, cssVars: toRegistryCssVars(item.cssVars) } : item;
 
 // Shared between index and style for backward compatibility.
 export const HEROCN_REGISTRY_STYLE = {
@@ -42,21 +38,19 @@ export const HEROCN_REGISTRY_STYLE = {
 export const registry = {
 	name: "herocn",
 	homepage: siteConfig.url,
-	items: (
-		[
-			{
-				name: "index",
-				...HEROCN_REGISTRY_STYLE,
-			},
-			{
-				name: "style",
-				...HEROCN_REGISTRY_STYLE,
-			},
-			...ui,
-			...hooks,
-			...examples,
-			...blocks,
-			...charts,
-		] satisfies Registry["items"]
-	).map(withRegistryCssVars),
+	items: [
+		{
+			name: "index",
+			...HEROCN_REGISTRY_STYLE,
+		},
+		{
+			name: "style",
+			...HEROCN_REGISTRY_STYLE,
+		},
+		...[...ui, ...hooks, ...examples, ...blocks, ...charts].map((item) =>
+			item.cssVars
+				? { ...item, cssVars: toRegistryCssVars(item.cssVars) }
+				: item,
+		),
+	] satisfies Registry["items"],
 } satisfies Registry;

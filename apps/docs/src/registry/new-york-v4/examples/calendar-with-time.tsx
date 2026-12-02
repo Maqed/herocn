@@ -31,7 +31,7 @@ export default function CalendarWithTime() {
 				<FieldGroup>
 					<Field>
 						<FieldLabel htmlFor="time-from">Start Time</FieldLabel>
-						<InputGroup>
+						<InputGroup variant="secondary">
 							<InputGroupInput
 								id="time-from"
 								type="time"
@@ -46,7 +46,7 @@ export default function CalendarWithTime() {
 					</Field>
 					<Field>
 						<FieldLabel htmlFor="time-to">End Time</FieldLabel>
-						<InputGroup>
+						<InputGroup variant="secondary">
 							<InputGroupInput
 								id="time-to"
 								type="time"

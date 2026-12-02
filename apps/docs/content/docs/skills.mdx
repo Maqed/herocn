@@ -1,0 +1,89 @@
+---
+title: Skills
+description: Teach your AI assistant how to build with herocn
+---
+
+herocn skills are instructions your AI coding assistant loads when it works with herocn components. They teach the agent herocn's design rules, so the code it writes looks right without you having to correct it.
+
+Skills complement the [MCP server](/docs/mcp). The MCP server lets the agent look up docs and component source; skills tell it how to compose those components. The skills are published on [skills.sh](https://skills.sh) and work with any agent it supports, including Claude Code, Cursor, Codex and OpenCode.
+
+<Callout>
+  We'll add more skills over time. Re-run the install command to get the latest versions.
+</Callout>
+
+## Installation
+
+Install every herocn skill into your project:
+
+<CodeBlockCommand command="npx skills add maqed/herocn" />
+
+Or install a single skill:
+
+<CodeBlockCommand command="npx skills add maqed/herocn --skill herocn-design" />
+
+The CLI detects your agent and copies the skill into its skills folder (for example, `.claude/skills/herocn-design/` for Claude Code). Commit that folder so everyone on your team gets the same rules.
+
+## Available skills
+
+### herocn-design
+
+Design rules for composing herocn primitives. The agent uses it whenever it writes, edits or reviews code that uses herocn components. You don't need to mention the skill or ask about variants.
+
+#### Form controls on a raised surface use the secondary variant
+
+herocn layers its backgrounds: the page sits at the bottom, and cards, dialogs and popovers sit above it. A form control's default style is built for the page background, so on a raised surface it blends in. The `secondary` variant gives the control a contrasting background.
+
+<ComponentPreview previewClassName="*:max-w-sm" name="card-demo" />
+
+The agent looks at each control's **nearest container**, the closest element that paints its own background, and picks the variant from it:
+
+| Nearest container | Variant |
+| --- | --- |
+| `Card` or `Surface` (default variant) | `secondary` |
+| `Accordion variant="surface"` | `secondary` |
+| `DialogContent`, `AlertDialogContent`, `SheetContent`, `DrawerContent`, `PopoverContent`, `HoverCardContent` | `secondary` |
+| `ButtonGroup`, choice cards, body cells of a default `Table`, and the search box in `ComboboxContent` | `secondary` |
+| `Card`/`Surface` with `secondary`, `tertiary` or `transparent`, table header cells, `Sidebar`, the page | default |
+
+Only the nearest container counts. An input in a `<Surface variant="secondary">` keeps the default variant even when that surface sits inside a default `Card`. An input in a dialog uses `secondary` even when the dialog's trigger sits inside a card.
+
+```tsx title="Before"
+<Card>
+  <CardContent>
+    <Input placeholder="Email" />
+    <Textarea placeholder="Bio" />
+  </CardContent>
+</Card>
+```
+
+```tsx title="After"
+<Card>
+  <CardContent>
+    <Input variant="secondary" placeholder="Email" />
+    <Textarea variant="secondary" placeholder="Bio" />
+  </CardContent>
+</Card>
+```
+
+The skill also knows where the prop goes on compound components. It goes on the `Select` root rather than `SelectTrigger`, on `InputGroup` rather than `InputGroupInput`, and on `RadioGroup` rather than each item.
+
+<ComponentPreview previewClassName="*:max-w-sm" name="popover-form" />
+
+#### Inputs in menus
+
+Form controls don't belong in menus, with one exception. A search box in a `DropdownMenu` uses `DropdownMenuInput`, which is already styled for the menu. If you ask for an input in a `ContextMenu` or `Menubar`, such as an inline rename, the agent opens a `Dialog` or `Popover` for it instead and tells you why.
+
+#### Design reviews
+
+Ask the agent to review herocn UI, and it checks the rules above and also improves the design more broadly: hierarchy, structure, spacing, copy and states. Its review separates **herocn rule violations** from **other design improvements**, so you can tell which is which.
+
+## Usage
+
+Once the skill is installed, work as usual. For example:
+
+- "Build a profile settings card with name, email, a role select and a bio."
+- "Add an edit dialog to my TaskCard component."
+- "Add a column picker with a search box to the table toolbar."
+- "Review `app/settings/page.tsx` for design issues."
+
+The source for every skill lives in [`packages/skills`](https://github.com/maqed/herocn/tree/main/packages/skills) on GitHub.

@@ -44,6 +44,10 @@ export const cssVars = {
 		"--surface": "white",
 		"--surface-secondary": "oklch(0.9524 0.0013 286.37)",
 		"--surface-tertiary": "oklch(0.9373 0.0013 286.37)",
+		"--surface-shadow":
+			"0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
+		"--field-shadow":
+			"0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
 		"--segment": "var(--snow)",
 		"--segment-foreground": "var(--eclipse)",
 
@@ -103,6 +107,10 @@ export const cssVars = {
 		"--surface": "oklch(0.2103 0.0059 285.89)",
 		"--surface-secondary": "oklch(0.257 0.0037 286.14)",
 		"--surface-tertiary": "oklch(0.2721 0.0024 247.91)",
+		"--surface-shadow":
+			"0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
+		"--field-shadow":
+			"0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
 		"--segment": "oklch(0.3964 0.01 285.93)",
 		"--segment-foreground": "var(--foreground)",
 
@@ -165,6 +173,8 @@ export const cssVars = {
 		"--color-surface": "var(--surface)",
 		"--color-surface-secondary": "var(--surface-secondary)",
 		"--color-surface-tertiary": "var(--surface-tertiary)",
+		"--shadow-surface": "var(--surface-shadow)",
+		"--shadow-field": "var(--field-shadow)",
 		"--color-segment": "var(--segment)",
 		"--color-segment-foreground": "var(--segment-foreground)",
 		"--color-default-soft": "var(--default-soft)",

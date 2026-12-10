@@ -20,6 +20,7 @@ export const ui: Registry["items"] = [
 				"--warning-soft-foreground": cssVars.light["--warning-soft-foreground"],
 				"--destructive-soft-foreground":
 					cssVars.light["--destructive-soft-foreground"],
+				"--surface-shadow": cssVars.light["--surface-shadow"],
 			},
 			dark: {
 				"--primary-soft-foreground": cssVars.dark["--primary-soft-foreground"],
@@ -27,6 +28,7 @@ export const ui: Registry["items"] = [
 				"--destructive-soft-foreground":
 					cssVars.dark["--destructive-soft-foreground"],
 				"--success-soft-foreground": cssVars.dark["--success-soft-foreground"],
+				"--surface-shadow": cssVars.dark["--surface-shadow"],
 			},
 			theme: {
 				"--color-primary-soft-foreground":
@@ -37,6 +39,7 @@ export const ui: Registry["items"] = [
 					cssVars.theme["--color-warning-soft-foreground"],
 				"--color-destructive-soft-foreground":
 					cssVars.theme["--color-destructive-soft-foreground"],
+				"--shadow-surface": cssVars.theme["--shadow-surface"],
 			},
 		},
 	},
@@ -350,16 +353,19 @@ export const ui: Registry["items"] = [
 				"--surface": cssVars.light["--surface"],
 				"--surface-secondary": cssVars.light["--surface-secondary"],
 				"--surface-tertiary": cssVars.light["--surface-tertiary"],
+				"--surface-shadow": cssVars.light["--surface-shadow"],
 			},
 			dark: {
 				"--surface": cssVars.dark["--surface"],
 				"--surface-secondary": cssVars.dark["--surface-secondary"],
 				"--surface-tertiary": cssVars.dark["--surface-tertiary"],
+				"--surface-shadow": cssVars.dark["--surface-shadow"],
 			},
 			theme: {
 				"--color-surface": cssVars.theme["--color-surface"],
 				"--color-surface-secondary": cssVars.theme["--color-surface-secondary"],
 				"--color-surface-tertiary": cssVars.theme["--color-surface-tertiary"],
+				"--shadow-surface": cssVars.theme["--shadow-surface"],
 			},
 		},
 	},
@@ -401,17 +407,20 @@ export const ui: Registry["items"] = [
 				"--default": cssVars.light["--default"],
 				"--destructive": cssVars.light["--destructive"],
 				"--destructive-foreground": cssVars.light["--destructive-foreground"],
+				"--field-shadow": cssVars.light["--field-shadow"],
 			},
 			dark: {
 				"--default": cssVars.dark["--default"],
 				"--destructive": cssVars.dark["--destructive"],
 				"--destructive-foreground": cssVars.dark["--destructive-foreground"],
+				"--field-shadow": cssVars.dark["--field-shadow"],
 			},
 			theme: {
 				"--color-default": cssVars.theme["--color-default"],
 				"--color-destructive": cssVars.theme["--color-destructive"],
 				"--color-destructive-foreground":
 					cssVars.theme["--color-destructive-foreground"],
+				"--shadow-field": cssVars.theme["--shadow-field"],
 			},
 		},
 		css: {
@@ -1050,6 +1059,17 @@ export const ui: Registry["items"] = [
 				type: "registry:ui",
 			},
 		],
+		cssVars: {
+			light: {
+				"--field-shadow": cssVars.light["--field-shadow"],
+			},
+			dark: {
+				"--field-shadow": cssVars.dark["--field-shadow"],
+			},
+			theme: {
+				"--shadow-field": cssVars.theme["--shadow-field"],
+			},
+		},
 		css: {
 			"@utility focus-ring": css["@utility focus-ring"],
 			"@utility invalid-field-ring": css["@utility invalid-field-ring"],
@@ -1094,6 +1114,17 @@ export const ui: Registry["items"] = [
 				type: "registry:ui",
 			},
 		],
+		cssVars: {
+			light: {
+				"--field-shadow": cssVars.light["--field-shadow"],
+			},
+			dark: {
+				"--field-shadow": cssVars.dark["--field-shadow"],
+			},
+			theme: {
+				"--shadow-field": cssVars.theme["--shadow-field"],
+			},
+		},
 		css: {
 			"@utility focus-ring": css["@utility focus-ring"],
 		},
@@ -1357,12 +1388,15 @@ export const ui: Registry["items"] = [
 		cssVars: {
 			light: {
 				"--default": cssVars.light["--default"],
+				"--field-shadow": cssVars.light["--field-shadow"],
 			},
 			dark: {
 				"--default": cssVars.dark["--default"],
+				"--field-shadow": cssVars.dark["--field-shadow"],
 			},
 			theme: {
 				"--color-default": cssVars.theme["--color-default"],
+				"--shadow-field": cssVars.theme["--shadow-field"],
 			},
 		},
 		css: {

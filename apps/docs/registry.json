@@ -63,6 +63,8 @@
           "surface": "white",
           "surface-secondary": "oklch(0.9524 0.0013 286.37)",
           "surface-tertiary": "oklch(0.9373 0.0013 286.37)",
+          "surface-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
           "segment": "var(--snow)",
           "segment-foreground": "var(--eclipse)",
           "default-soft": "color-mix(in oklab, var(--default) 50%, transparent)",
@@ -116,6 +118,8 @@
           "surface": "oklch(0.2103 0.0059 285.89)",
           "surface-secondary": "oklch(0.257 0.0037 286.14)",
           "surface-tertiary": "oklch(0.2721 0.0024 247.91)",
+          "surface-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
           "segment": "oklch(0.3964 0.01 285.93)",
           "segment-foreground": "var(--foreground)",
           "default-soft": "color-mix(in oklab, var(--default) 50%, transparent)",
@@ -172,6 +176,8 @@
           "color-surface": "var(--surface)",
           "color-surface-secondary": "var(--surface-secondary)",
           "color-surface-tertiary": "var(--surface-tertiary)",
+          "shadow-surface": "var(--surface-shadow)",
+          "shadow-field": "var(--field-shadow)",
           "color-segment": "var(--segment)",
           "color-segment-foreground": "var(--segment-foreground)",
           "color-default-soft": "var(--default-soft)",
@@ -298,6 +304,8 @@
           "surface": "white",
           "surface-secondary": "oklch(0.9524 0.0013 286.37)",
           "surface-tertiary": "oklch(0.9373 0.0013 286.37)",
+          "surface-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)",
           "segment": "var(--snow)",
           "segment-foreground": "var(--eclipse)",
           "default-soft": "color-mix(in oklab, var(--default) 50%, transparent)",
@@ -351,6 +359,8 @@
           "surface": "oklch(0.2103 0.0059 285.89)",
           "surface-secondary": "oklch(0.257 0.0037 286.14)",
           "surface-tertiary": "oklch(0.2721 0.0024 247.91)",
+          "surface-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)",
           "segment": "oklch(0.3964 0.01 285.93)",
           "segment-foreground": "var(--foreground)",
           "default-soft": "color-mix(in oklab, var(--default) 50%, transparent)",
@@ -407,6 +417,8 @@
           "color-surface": "var(--surface)",
           "color-surface-secondary": "var(--surface-secondary)",
           "color-surface-tertiary": "var(--surface-tertiary)",
+          "shadow-surface": "var(--surface-shadow)",
+          "shadow-field": "var(--field-shadow)",
           "color-segment": "var(--segment)",
           "color-segment-foreground": "var(--segment-foreground)",
           "color-default-soft": "var(--default-soft)",
@@ -489,19 +501,22 @@
           "primary-soft-foreground": "color-mix(in oklab, var(--primary) 70%, var(--foreground) 30%)",
           "success-soft-foreground": "color-mix(in oklab, var(--success) 80%, var(--foreground) 60%)",
           "warning-soft-foreground": "color-mix(in oklab, var(--warning) 80%, var(--foreground) 70%)",
-          "destructive-soft-foreground": "color-mix(in oklab, var(--destructive) 70%, var(--foreground) 40%)"
+          "destructive-soft-foreground": "color-mix(in oklab, var(--destructive) 70%, var(--foreground) 40%)",
+          "surface-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
         },
         "dark": {
           "primary-soft-foreground": "color-mix(in oklab, var(--primary) 80%, var(--foreground) 30%)",
           "warning-soft-foreground": "color-mix(in oklab, var(--warning) 80%, var(--foreground) 30%)",
           "destructive-soft-foreground": "color-mix(in oklab, var(--destructive) 80%, var(--foreground) 30%)",
-          "success-soft-foreground": "color-mix(in oklab, var(--success) 80%, var(--foreground) 30%)"
+          "success-soft-foreground": "color-mix(in oklab, var(--success) 80%, var(--foreground) 30%)",
+          "surface-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
         },
         "theme": {
           "color-primary-soft-foreground": "var(--primary-soft-foreground)",
           "color-success-soft-foreground": "var(--success-soft-foreground)",
           "color-warning-soft-foreground": "var(--warning-soft-foreground)",
-          "color-destructive-soft-foreground": "var(--destructive-soft-foreground)"
+          "color-destructive-soft-foreground": "var(--destructive-soft-foreground)",
+          "shadow-surface": "var(--surface-shadow)"
         }
       }
     },
@@ -851,17 +866,20 @@
         "light": {
           "surface": "white",
           "surface-secondary": "oklch(0.9524 0.0013 286.37)",
-          "surface-tertiary": "oklch(0.9373 0.0013 286.37)"
+          "surface-tertiary": "oklch(0.9373 0.0013 286.37)",
+          "surface-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
         },
         "dark": {
           "surface": "oklch(0.2103 0.0059 285.89)",
           "surface-secondary": "oklch(0.257 0.0037 286.14)",
-          "surface-tertiary": "oklch(0.2721 0.0024 247.91)"
+          "surface-tertiary": "oklch(0.2721 0.0024 247.91)",
+          "surface-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
         },
         "theme": {
           "color-surface": "var(--surface)",
           "color-surface-secondary": "var(--surface-secondary)",
-          "color-surface-tertiary": "var(--surface-tertiary)"
+          "color-surface-tertiary": "var(--surface-tertiary)",
+          "shadow-surface": "var(--surface-shadow)"
         }
       }
     },
@@ -911,17 +929,20 @@
         "light": {
           "default": "oklch(94% 0.001 286.375)",
           "destructive": "oklch(0.6532 0.2328 25.74)",
-          "destructive-foreground": "var(--snow)"
+          "destructive-foreground": "var(--snow)",
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
         },
         "dark": {
           "default": "oklch(27.4% 0.006 286.033)",
           "destructive": "oklch(0.594 0.1967 24.63)",
-          "destructive-foreground": "var(--snow)"
+          "destructive-foreground": "var(--snow)",
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
         },
         "theme": {
           "color-default": "var(--default)",
           "color-destructive": "var(--destructive)",
-          "color-destructive-foreground": "var(--destructive-foreground)"
+          "color-destructive-foreground": "var(--destructive-foreground)",
+          "shadow-field": "var(--field-shadow)"
         }
       },
       "css": {
@@ -1699,6 +1720,17 @@
           "type": "registry:ui"
         }
       ],
+      "cssVars": {
+        "light": {
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
+        },
+        "dark": {
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
+        },
+        "theme": {
+          "shadow-field": "var(--field-shadow)"
+        }
+      },
       "css": {
         "@utility focus-ring": {
           "@apply ring-2 ring-ring ring-offset-2 ring-offset-background outline-none": {}
@@ -1752,6 +1784,17 @@
           "type": "registry:ui"
         }
       ],
+      "cssVars": {
+        "light": {
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
+        },
+        "dark": {
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
+        },
+        "theme": {
+          "shadow-field": "var(--field-shadow)"
+        }
+      },
       "css": {
         "@utility focus-ring": {
           "@apply ring-2 ring-ring ring-offset-2 ring-offset-background outline-none": {}
@@ -2049,13 +2092,16 @@
       ],
       "cssVars": {
         "light": {
-          "default": "oklch(94% 0.001 286.375)"
+          "default": "oklch(94% 0.001 286.375)",
+          "field-shadow": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.04)"
         },
         "dark": {
-          "default": "oklch(27.4% 0.006 286.033)"
+          "default": "oklch(27.4% 0.006 286.033)",
+          "field-shadow": "0 0 0 1px rgba(255, 255, 255, 0.14), 0 1px 2px 0 rgba(0, 0, 0, 0.4)"
         },
         "theme": {
-          "color-default": "var(--default)"
+          "color-default": "var(--default)",
+          "shadow-field": "var(--field-shadow)"
         }
       },
       "css": {

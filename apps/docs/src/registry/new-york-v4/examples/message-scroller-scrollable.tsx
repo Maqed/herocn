@@ -55,7 +55,7 @@ export default function MessageScrollerScrollable() {
 					<ScrollStateFooter />
 				</MessageScrollerProvider>
 			</Card>
-			<div className="px-0.5 text-center text-muted-foreground text-xs">
+			<div className="text-muted-foreground px-0.5 text-center text-xs">
 				Scroll the transcript to see the footer update.
 			</div>
 		</div>
@@ -80,7 +80,7 @@ function ScrollStateFooter() {
 	const status = getScrollStatus({ start, end });
 
 	return (
-		<CardFooter className="justify-center border-t text-center text-muted-foreground text-sm">
+		<CardFooter className="text-muted-foreground justify-center border-t text-center text-sm">
 			{status}
 		</CardFooter>
 	);

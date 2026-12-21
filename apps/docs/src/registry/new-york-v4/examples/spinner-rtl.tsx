@@ -42,7 +42,7 @@ export function SpinnerRtl() {
 		>
 			<Spinner />
 			<div className="flex min-w-0 flex-1 flex-col">
-				<span className="truncate font-medium text-sm">{t.title}</span>
+				<span className="truncate text-sm font-medium">{t.title}</span>
 			</div>
 			<span className="text-sm tabular-nums">{t.amount}</span>
 		</Surface>

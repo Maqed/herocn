@@ -74,7 +74,7 @@ export default function InputOTPForm() {
 						Having trouble signing in?{" "}
 						<a
 							href="#"
-							className="underline underline-offset-4 transition-colors hover:text-primary"
+							className="hover:text-primary underline underline-offset-4 transition-colors"
 						>
 							Contact support
 						</a>

@@ -118,7 +118,7 @@ function PreviewWrapper({
 			<div
 				data-align={align}
 				className={cn(
-					"preview not-prose relative flex min-h-72 w-full justify-center p-10 px-0.5 data-[chromeless=true]:h-auto data-[align=start]:items-start data-[align=end]:items-end data-[align=center]:items-center data-[chromeless=true]:p-0 sm:px-4 md:px-10",
+					"preview not-prose relative flex min-h-72 w-full justify-center p-10 px-0.5 data-[align=center]:items-center data-[align=end]:items-end data-[align=start]:items-start data-[chromeless=true]:h-auto data-[chromeless=true]:p-0 sm:px-4 md:px-10",
 					previewClassName,
 				)}
 			>

@@ -43,10 +43,10 @@ export default function NotFound() {
 								className="absolute inset-0 hidden h-full w-full object-cover dark:block"
 							/>
 						</EmptyMedia>
-						<EmptyTitle className="font-bold text-4xl tracking-tight">
+						<EmptyTitle className="text-4xl font-bold tracking-tight">
 							404
 						</EmptyTitle>
-						<EmptyDescription className="mt-2 max-w-sm text-balance text-base">
+						<EmptyDescription className="mt-2 max-w-sm text-base text-balance">
 							Sorry, the page you&apos;re looking for could not be found.
 						</EmptyDescription>
 					</EmptyHeader>

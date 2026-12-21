@@ -10,13 +10,13 @@ Add the herocn server to your project's `opencode.json` configuration file:
 
 ```json title="opencode.json"
 {
-	"$schema": "https://opencode.ai/config.json",
-	"mcp": {
-		"herocn": {
-			"type": "local",
-			"command": ["npx", "-y", "@herocn/mcp@latest"]
-		}
-	}
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "herocn": {
+      "type": "local",
+      "command": ["npx", "-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -36,12 +36,12 @@ Or manually add to your project's `.mcp.json` file:
 
 ```json title=".mcp.json"
 {
-	"mcpServers": {
-		"herocn": {
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"]
-		}
-	}
+  "mcpServers": {
+    "herocn": {
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -69,12 +69,12 @@ Add the herocn server to your project's `.cursor/mcp.json` configuration file:
 
 ```json title=".cursor/mcp.json"
 {
-	"mcpServers": {
-		"herocn": {
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"]
-		}
-	}
+  "mcpServers": {
+    "herocn": {
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -88,12 +88,12 @@ Add the herocn server to your `claude_desktop_config.json` configuration file:
 
 ```json title="claude_desktop_config.json"
 {
-	"mcpServers": {
-		"herocn": {
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"]
-		}
-	}
+  "mcpServers": {
+    "herocn": {
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -107,13 +107,13 @@ To configure MCP in VS Code with GitHub Copilot, add the herocn server to your p
 
 ```json title=".vscode/mcp.json"
 {
-	"servers": {
-		"herocn": {
-			"type": "stdio",
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"]
-		}
-	}
+  "servers": {
+    "herocn": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -127,12 +127,12 @@ Add the herocn server to your project's `.windsurf/mcp.json` configuration file:
 
 ```json title=".windsurf/mcp.json"
 {
-	"mcpServers": {
-		"herocn": {
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"]
-		}
-	}
+  "mcpServers": {
+    "herocn": {
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"]
+    }
+  }
 }
 ```
 
@@ -146,13 +146,13 @@ Add the herocn server to your `settings.json` configuration file. Open settings 
 
 ```json title="settings.json"
 {
-	"context_servers": {
-		"herocn": {
-			"command": "npx",
-			"args": ["-y", "@herocn/mcp@latest"],
-			"env": {}
-		}
-	}
+  "context_servers": {
+    "herocn": {
+      "command": "npx",
+      "args": ["-y", "@herocn/mcp@latest"],
+      "env": {}
+    }
+  }
 }
 ```
 
@@ -176,14 +176,14 @@ Once configured, ask your AI assistant questions like:
 
 The MCP server provides these tools to AI assistants:
 
-| Tool | Description |
-|------|-------------|
-| `list_docs` | List all available herocn documentation pages |
-| `get_doc` | Fetch the full markdown content of a documentation page |
-| `search_docs` | Keyword search over the documentation with ranked results and snippets |
-| `list_components` | List all available herocn registry components |
-| `get_component` | Fetch a component package including source, dependencies, CSS variables, and the install command |
-| `get_install_command` | Get the install command for a registry component |
+| Tool                  | Description                                                                                      |
+| --------------------- | ------------------------------------------------------------------------------------------------ |
+| `list_docs`           | List all available herocn documentation pages                                                    |
+| `get_doc`             | Fetch the full markdown content of a documentation page                                          |
+| `search_docs`         | Keyword search over the documentation with ranked results and snippets                           |
+| `list_components`     | List all available herocn registry components                                                    |
+| `get_component`       | Fetch a component package including source, dependencies, CSS variables, and the install command |
+| `get_install_command` | Get the install command for a registry component                                                 |
 
 ## Troubleshooting
 

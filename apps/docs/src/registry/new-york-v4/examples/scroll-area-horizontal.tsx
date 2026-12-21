@@ -23,7 +23,7 @@ export const works: Artwork[] = [
 
 export function ScrollAreaHorizontalDemo() {
 	return (
-		<ScrollArea className="whitespace-nowrap rounded-xl">
+		<ScrollArea className="rounded-xl whitespace-nowrap">
 			<Surface className="flex w-max space-x-4 p-6">
 				{works.map((artwork) => (
 					<figure key={artwork.artist} className="shrink-0">
@@ -34,9 +34,9 @@ export function ScrollAreaHorizontalDemo() {
 								className="aspect-3/4 h-fit w-fit object-cover"
 							/>
 						</div>
-						<figcaption className="pt-2 text-muted-foreground text-xs">
+						<figcaption className="text-muted-foreground pt-2 text-xs">
 							Photo by{" "}
-							<span className="font-semibold text-foreground">
+							<span className="text-foreground font-semibold">
 								{artwork.artist}
 							</span>
 						</figcaption>

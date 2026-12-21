@@ -41,7 +41,7 @@ function ToggleGroup({
 			orientation={orientation}
 			style={{ "--gap": spacing } as React.CSSProperties}
 			className={cn(
-				"group/toggle-group flex w-fit flex-row items-center gap-[--spacing(var(--gap))] *:active:scale-100 *:aria-pressed:scale-100 data-[spacing=0]:data-[variant=default]:rounded-3xl data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
+				"group/toggle-group flex w-fit flex-row items-center gap-[--spacing(var(--gap))] *:active:scale-100 *:aria-pressed:scale-100 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch data-[spacing=0]:data-[variant=default]:rounded-3xl",
 				className,
 			)}
 			{...props}
@@ -71,7 +71,7 @@ function ToggleGroupItem({
 			data-size={context.size || size}
 			data-spacing={context.spacing}
 			className={cn(
-				"shrink-0 focus:z-10 focus-visible:z-10 data-[state=on]:bg-muted group-data-[spacing=0]/toggle-group:rounded-none group-data-[spacing=0]/toggle-group:px-3 group-data-[spacing=0]/toggle-group:shadow-none group-data-[spacing=0]/toggle-group:has-data-[icon=inline-start]:ps-2.5 group-data-[spacing=0]/toggle-group:has-data-[icon=inline-end]:pe-2.5 group-data-[orientation=horizontal]/toggle-group:data-[spacing=0]:last:rounded-e-3xl group-data-[orientation=vertical]/toggle-group:data-[spacing=0]:last:rounded-b-3xl group-data-[orientation=horizontal]/toggle-group:data-[spacing=0]:first:rounded-s-3xl group-data-[orientation=vertical]/toggle-group:data-[spacing=0]:first:rounded-t-3xl",
+				"data-[state=on]:bg-muted shrink-0 group-data-[spacing=0]/toggle-group:rounded-none group-data-[spacing=0]/toggle-group:px-3 group-data-[spacing=0]/toggle-group:shadow-none focus:z-10 focus-visible:z-10 group-data-[spacing=0]/toggle-group:has-data-[icon=inline-end]:pe-2.5 group-data-[spacing=0]/toggle-group:has-data-[icon=inline-start]:ps-2.5 group-data-[orientation=horizontal]/toggle-group:data-[spacing=0]:first:rounded-s-3xl group-data-[orientation=vertical]/toggle-group:data-[spacing=0]:first:rounded-t-3xl group-data-[orientation=horizontal]/toggle-group:data-[spacing=0]:last:rounded-e-3xl group-data-[orientation=vertical]/toggle-group:data-[spacing=0]:last:rounded-b-3xl",
 				toggleVariants({
 					variant: context.variant || variant,
 					size: context.size || size,

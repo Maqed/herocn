@@ -452,7 +452,7 @@ import { Button } from "@/components/ui/button";
 ````
 
 ```tsx
-<Button>Click me</Button>
+<Button>Click me</Button>;
 ```
 
 ## Composition

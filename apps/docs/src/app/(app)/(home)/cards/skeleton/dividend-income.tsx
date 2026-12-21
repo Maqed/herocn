@@ -24,22 +24,22 @@ export function DividendIncome() {
 					{rows.map((row) => (
 						<div
 							key={row}
-							className="flex items-center gap-3 rounded-xl bg-muted p-3"
+							className="bg-muted flex items-center gap-3 rounded-xl p-3"
 						>
 							<div className="flex flex-1 flex-col gap-2">
-								<Skeleton className="h-4 w-28 rounded-md bg-muted-foreground/15" />
-								<Skeleton className="h-3 w-20 rounded-md bg-muted-foreground/15" />
+								<Skeleton className="bg-muted-foreground/15 h-4 w-28 rounded-md" />
+								<Skeleton className="bg-muted-foreground/15 h-3 w-20 rounded-md" />
 							</div>
 							<div className="hidden h-8 w-24 items-end gap-1 md:flex">
 								{miniBars.map((h, i) => (
 									<Skeleton
 										key={i}
-										className="flex-1 rounded-t-sm rounded-b-none bg-muted-foreground/15"
+										className="bg-muted-foreground/15 flex-1 rounded-t-sm rounded-b-none"
 										style={{ height: `${h}%` }}
 									/>
 								))}
 							</div>
-							<Skeleton className="hidden h-4 w-16 rounded-md bg-muted-foreground/15 md:block" />
+							<Skeleton className="bg-muted-foreground/15 hidden h-4 w-16 rounded-md md:block" />
 						</div>
 					))}
 				</div>

@@ -4,7 +4,7 @@ export default function AspectRatioSquare() {
 	return (
 		<AspectRatio
 			ratio={1 / 1}
-			className="w-full max-w-[12rem] rounded-lg bg-muted"
+			className="bg-muted w-full max-w-[12rem] rounded-lg"
 		>
 			<img
 				src="https://avatar.vercel.sh/shadcn1"

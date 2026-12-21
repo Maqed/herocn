@@ -39,7 +39,7 @@ export function ClaimableBalance() {
 							<span className="text-muted-foreground text-sm">
 								Net Royalties
 							</span>
-							<span className="font-medium text-sm tabular-nums">
+							<span className="text-sm font-medium tabular-nums">
 								${formatCurrency(netRoyalties)}
 							</span>
 						</div>
@@ -47,7 +47,7 @@ export function ClaimableBalance() {
 							<span className="text-muted-foreground text-sm">
 								Processing Fee
 							</span>
-							<span className="font-medium text-sm tabular-nums">
+							<span className="text-sm font-medium tabular-nums">
 								-${formatCurrency(processingFee)}
 							</span>
 						</div>
@@ -56,7 +56,7 @@ export function ClaimableBalance() {
 							<span className="text-muted-foreground text-sm">
 								Total Ready to Claim
 							</span>
-							<span className="font-semibold text-sm tabular-nums">
+							<span className="text-sm font-semibold tabular-nums">
 								${formatCurrency(totalClaimable)} USD
 							</span>
 						</div>

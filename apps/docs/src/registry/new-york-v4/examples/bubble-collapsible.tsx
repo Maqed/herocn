@@ -40,7 +40,7 @@ export default function BubbleCollapsible() {
 								render={
 									<Button
 										variant="link"
-										className="gap-1 p-0 text-muted-foreground"
+										className="text-muted-foreground gap-1 p-0"
 									/>
 								}
 							>

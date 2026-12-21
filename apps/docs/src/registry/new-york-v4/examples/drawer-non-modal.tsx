@@ -22,7 +22,7 @@ export default function DrawerNonModal() {
 					<DrawerTitle>Non modal drawer</DrawerTitle>
 				</DrawerHeader>
 				<div className="flex-1 p-4">
-					<div className="rounded-2xl bg-muted group-data-[swipe-axis=x]/drawer-content:size-full group-data-[swipe-axis=y]/drawer-content:h-80 group-data-[swipe-axis=y]/drawer-content:w-full" />
+					<div className="bg-muted rounded-2xl group-data-[swipe-axis=x]/drawer-content:size-full group-data-[swipe-axis=y]/drawer-content:h-80 group-data-[swipe-axis=y]/drawer-content:w-full" />
 				</div>
 				<DrawerFooter>
 					<DrawerClose render={<Button />}>Close</DrawerClose>

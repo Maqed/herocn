@@ -145,7 +145,7 @@ export default function SidebarCollapsible() {
 					<SidebarMenu>
 						<SidebarMenuItem>
 							<SidebarMenuButton size="lg" tooltip="herocn">
-								<div className="flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
+								<div className="bg-sidebar-primary text-sidebar-primary-foreground flex aspect-square size-8 items-center justify-center rounded-lg">
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
 										viewBox="0 0 144 144"

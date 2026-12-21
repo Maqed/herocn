@@ -16,7 +16,7 @@ function Tabs({
 			data-orientation={orientation}
 			orientation={orientation}
 			className={cn(
-				"group/tabs flex gap-2 data-[orientation=vertical]:flex-row data-[orientation=horizontal]:flex-col",
+				"group/tabs flex gap-2 data-[orientation=horizontal]:flex-col data-[orientation=vertical]:flex-row",
 				className,
 			)}
 			{...props}
@@ -37,8 +37,8 @@ const tabsListVariants = cva(
 				],
 				line: [
 					"rounded-none bg-transparent p-0",
-					"group-data-[orientation=horizontal]/tabs:flex-row group-data-[orientation=horizontal]/tabs:overflow-x-auto group-data-[orientation=horizontal]/tabs:border-border group-data-[orientation=horizontal]/tabs:border-b group-data-[orientation=horizontal]/tabs:[scrollbar-width:none]",
-					"group-data-[orientation=vertical]/tabs:flex-col group-data-[orientation=vertical]/tabs:border-border group-data-[orientation=vertical]/tabs:border-s",
+					"group-data-[orientation=horizontal]/tabs:border-border group-data-[orientation=horizontal]/tabs:[scrollbar-width:none] group-data-[orientation=horizontal]/tabs:flex-row group-data-[orientation=horizontal]/tabs:overflow-x-auto group-data-[orientation=horizontal]/tabs:border-b",
+					"group-data-[orientation=vertical]/tabs:border-border group-data-[orientation=vertical]/tabs:flex-col group-data-[orientation=vertical]/tabs:border-s",
 				],
 			},
 		},
@@ -75,8 +75,8 @@ function TabsTrigger({ className, ...props }: TabsPrimitive.Tab.Props) {
 			data-slot="tabs-trigger"
 			className={cn(
 				// Base
-				"relative z-1 flex h-8 w-full cursor-pointer select-none items-center justify-center gap-1.5 whitespace-nowrap px-4 text-center font-medium text-muted-foreground text-sm outline-none",
-				"[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+				"text-muted-foreground relative z-1 flex h-8 w-full cursor-pointer items-center justify-center gap-1.5 px-4 text-center text-sm font-medium whitespace-nowrap outline-none select-none",
+				"[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 				"transition-[color,box-shadow] duration-150 ease-out motion-reduce:transition-none",
 				// Default variant: pill shape + vertical min-width
 				"group-data-[variant=default]/tabs-list:rounded-3xl",

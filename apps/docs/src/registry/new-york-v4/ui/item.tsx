@@ -34,20 +34,20 @@ function ItemSeparator({
 }
 
 const itemVariants = cva(
-	"group/item focus-visible:focus-ring flex w-full flex-wrap items-center rounded-2xl text-sm outline-none transition-[box-shadow] duration-100 [a]:hover:bg-accent [a]:hover:text-accent-foreground",
+	"group/item focus-visible:focus-ring [a]:hover:bg-accent [a]:hover:text-accent-foreground flex w-full flex-wrap items-center rounded-2xl text-sm transition-[box-shadow] duration-100 outline-none",
 	{
 		variants: {
 			variant: {
 				default: "bg-surface shadow-sm",
 				secondary: "bg-surface-secondary",
 				tertiary: "bg-surface-tertiary",
-				outline: "border border-border",
+				outline: "border-border border",
 				transparent: "",
 			},
 			size: {
 				default: "gap-2.5 px-3 py-2.5",
 				sm: "gap-2 px-2.5 py-2",
-				xs: "gap-1.5 in-data-[slot=dropdown-menu-content]:p-0 px-2 py-1.5",
+				xs: "gap-1.5 px-2 py-1.5 in-data-[slot=dropdown-menu-content]:p-0",
 			},
 		},
 		defaultVariants: {
@@ -87,7 +87,7 @@ const itemMediaVariants = cva(
 		variants: {
 			variant: {
 				default: "bg-transparent",
-				icon: "rounded-lg bg-default p-2 group-data-[size=sm]/item:p-1.5 group-data-[size=xs]/item:p-1.5 group-data-[variant=secondary]/item:brightness-95 group-data-[variant=tertiary]/item:brightness-90 dark:group-data-[variant=secondary]/item:brightness-150 dark:group-data-[variant=tertiary]/item:brightness-150 [&_svg:not([class*='size-'])]:size-4",
+				icon: "bg-default rounded-lg p-2 group-data-[size=sm]/item:p-1.5 group-data-[size=xs]/item:p-1.5 group-data-[variant=secondary]/item:brightness-95 group-data-[variant=tertiary]/item:brightness-90 dark:group-data-[variant=secondary]/item:brightness-150 dark:group-data-[variant=tertiary]/item:brightness-150 [&_svg:not([class*='size-'])]:size-4",
 				image:
 					"size-7 overflow-hidden rounded-lg group-data-[size=sm]/item:size-6 group-data-[size=xs]/item:size-5 group-data-[size=xs]/item:rounded-md [&_img]:size-full [&_img]:object-cover",
 			},
@@ -131,7 +131,7 @@ function ItemTitle({ className, ...props }: React.ComponentProps<"div">) {
 		<div
 			data-slot="item-title"
 			className={cn(
-				"line-clamp-1 flex w-fit items-center gap-2 font-medium text-sm leading-tight underline-offset-4 group-data-[size=sm]/item:text-xs group-data-[size=xs]/item:text-xs",
+				"line-clamp-1 flex w-fit items-center gap-2 text-sm leading-tight font-medium underline-offset-4 group-data-[size=sm]/item:text-xs group-data-[size=xs]/item:text-xs",
 				className,
 			)}
 			{...props}
@@ -144,7 +144,7 @@ function ItemDescription({ className, ...props }: React.ComponentProps<"p">) {
 		<p
 			data-slot="item-description"
 			className={cn(
-				"line-clamp-2 text-start font-normal text-muted-foreground text-xs leading-snug group-data-[size=sm]/item:text-[11px] group-data-[size=xs]/item:text-[11px] [&>a:hover]:text-primary [&>a]:underline [&>a]:underline-offset-4",
+				"text-muted-foreground [&>a:hover]:text-primary line-clamp-2 text-start text-xs leading-snug font-normal group-data-[size=sm]/item:text-[11px] group-data-[size=xs]/item:text-[11px] [&>a]:underline [&>a]:underline-offset-4",
 				className,
 			)}
 			{...props}

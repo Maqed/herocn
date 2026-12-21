@@ -79,7 +79,7 @@ export function PayoutThreshold() {
 							<FieldLabel id="min-payout-label">
 								Minimum Payout Amount
 							</FieldLabel>
-							<span className="font-semibold text-2xl tabular-nums">
+							<span className="text-2xl font-semibold tabular-nums">
 								$2500.00
 							</span>
 						</div>

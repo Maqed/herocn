@@ -27,7 +27,7 @@ function QuestionnaireProgress({
 		<QuestionnairePrimitive.Progress
 			data-slot="questionnaire-progress"
 			className={cn(
-				"w-fit min-w-[14ch] font-medium text-muted-foreground text-xs tabular-nums group-has-data-[slot=card-action]/card:leading-6",
+				"text-muted-foreground w-fit min-w-[14ch] text-xs font-medium tabular-nums group-has-data-[slot=card-action]/card:leading-6",
 				className,
 			)}
 			{...props}
@@ -59,7 +59,7 @@ function QuestionnaireTitle({
 		<QuestionnairePrimitive.Title
 			data-slot="questionnaire-title"
 			className={cn(
-				"text-pretty font-semibold text-base [&:not(:has(~[data-slot=questionnaire-description]))]:mb-5",
+				"text-base font-semibold text-pretty [&:not(:has(~[data-slot=questionnaire-description]))]:mb-5",
 				className,
 			)}
 			{...props}
@@ -74,7 +74,7 @@ function QuestionnaireDescription({
 	return (
 		<QuestionnairePrimitive.Description
 			data-slot="questionnaire-description"
-			className={cn("text-pretty text-muted-foreground text-sm", className)}
+			className={cn("text-muted-foreground text-sm text-pretty", className)}
 			{...props}
 		/>
 	);
@@ -109,9 +109,9 @@ function QuestionnaireChoice({
 			data-slot="questionnaire-choice"
 			data-variant={variant}
 			className={cn(
-				"group/questionnaire-choice relative flex min-h-11 cursor-pointer select-none items-start gap-3.5 rounded-xl border border-input bg-input px-4 py-3.5 text-start text-sm shadow-xs outline-none dark:brightness-100",
+				"group/questionnaire-choice border-input bg-input relative flex min-h-11 cursor-pointer items-start gap-3.5 rounded-xl border px-4 py-3.5 text-start text-sm shadow-xs outline-none select-none dark:brightness-100",
 				"data-[variant=secondary]:bg-default data-[variant=secondary]:shadow-none not-dark:data-[variant=secondary]:brightness-100",
-				"hover:not-focus-visible:brightness-97 hover:not-focus-visible:data-[variant=secondary]:bg-default not-dark:hover:not-focus-visible:data-[variant=secondary]:brightness-96 dark:hover:not-focus-visible:brightness-110",
+				"hover:not-focus-visible:data-[variant=secondary]:bg-default hover:not-focus-visible:brightness-97 not-dark:hover:not-focus-visible:data-[variant=secondary]:brightness-96 dark:hover:not-focus-visible:brightness-110",
 				"has-[>input:not([aria-invalid=true]):focus-visible]:focus-field-ring has-[>input:not([aria-invalid=true]):focus-visible]:ring-ring",
 				"has-[>input[aria-invalid=true]:not(:focus-visible)]:invalid-field-ring has-[>input[aria-invalid=true]:focus-visible]:invalid-field-ring-focus",
 				"data-checked:border-primary data-checked:bg-primary-soft",
@@ -127,11 +127,11 @@ function QuestionnaireChoice({
 			<span
 				aria-hidden="true"
 				data-slot="questionnaire-choice-indicator"
-				className="pointer-events-none relative flex size-4 shrink-0 items-center justify-center rounded-xl border border-input bg-default group-data-[variant=secondary]/questionnaire-choice:group-data-unchecked/questionnaire-choice:bg-card group-data-[type=radio]/questionnaire-choice:rounded-full group-data-checked/questionnaire-choice:border-primary group-data-checked/questionnaire-choice:bg-primary group-data-checked/questionnaire-choice:text-primary-foreground dark:group-data-checked/questionnaire-choice:bg-primary"
+				className="border-input bg-default group-data-[variant=secondary]/questionnaire-choice:group-data-unchecked/questionnaire-choice:bg-card group-data-checked/questionnaire-choice:border-primary group-data-checked/questionnaire-choice:bg-primary group-data-checked/questionnaire-choice:text-primary-foreground dark:group-data-checked/questionnaire-choice:bg-primary pointer-events-none relative flex size-4 shrink-0 items-center justify-center rounded-xl border group-data-[type=radio]/questionnaire-choice:rounded-full"
 			>
 				<span
 					data-slot="questionnaire-choice-indicator-dot"
-					className="hidden size-2 rounded-full bg-primary-foreground group-data-checked/questionnaire-choice:block group-data-[type=checkbox]/questionnaire-choice:hidden"
+					className="bg-primary-foreground hidden size-2 rounded-full group-data-checked/questionnaire-choice:block group-data-[type=checkbox]/questionnaire-choice:hidden"
 				/>
 				<CheckIcon
 					data-slot="questionnaire-choice-indicator-check"
@@ -146,7 +146,7 @@ function QuestionnaireChoice({
 			</QuestionnairePrimitive.ChoiceLabel>
 			<QuestionnairePrimitive.ChoiceShortcut
 				data-slot="questionnaire-choice-shortcut"
-				className="pointer-events-none ms-auto mt-0.5 hidden size-5 shrink-0 items-center justify-center rounded-full border border-input bg-background/80 font-medium font-mono text-[0.625rem] text-muted-foreground leading-none group-data-shortcut/questionnaire-choice:inline-flex"
+				className="border-input bg-background/80 text-muted-foreground pointer-events-none ms-auto mt-0.5 hidden size-5 shrink-0 items-center justify-center rounded-full border font-mono text-[0.625rem] leading-none font-medium group-data-shortcut/questionnaire-choice:inline-flex"
 			/>
 		</QuestionnairePrimitive.Choice>
 	);
@@ -164,9 +164,9 @@ function QuestionnaireInput({
 			data-slot="questionnaire-input"
 			data-variant={variant}
 			className={cn(
-				"w-full min-w-0 rounded-xl bg-input px-2.5 py-1.5 text-sm shadow-xs outline-none transition-[background-color,box-shadow,opacity,filter] placeholder:text-muted-foreground md:px-3 md:py-2 dark:brightness-100",
+				"bg-input placeholder:text-muted-foreground w-full min-w-0 rounded-xl px-2.5 py-1.5 text-sm shadow-xs transition-[background-color,box-shadow,opacity,filter] outline-none md:px-3 md:py-2 dark:brightness-100",
 				"data-[variant=secondary]:bg-default data-[variant=secondary]:shadow-none not-dark:data-[variant=secondary]:brightness-100",
-				"hover:not-focus-visible:brightness-97 hover:not-focus-visible:data-[variant=secondary]:bg-default not-dark:hover:not-focus-visible:data-[variant=secondary]:brightness-96 dark:hover:not-focus-visible:brightness-110",
+				"hover:not-focus-visible:data-[variant=secondary]:bg-default hover:not-focus-visible:brightness-97 not-dark:hover:not-focus-visible:data-[variant=secondary]:brightness-96 dark:hover:not-focus-visible:brightness-110",
 				"not-aria-invalid:focus-visible:focus-field-ring not-aria-invalid:focus-visible:ring-ring",
 				"aria-invalid:not-focus-visible:invalid-field-ring aria-invalid:focus-visible:invalid-field-ring-focus",
 				"disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
@@ -185,7 +185,7 @@ function QuestionnaireError({
 	return (
 		<QuestionnairePrimitive.Error
 			data-slot="questionnaire-error"
-			className={cn("font-normal text-destructive text-sm", className)}
+			className={cn("text-destructive text-sm font-normal", className)}
 			{...props}
 		/>
 	);

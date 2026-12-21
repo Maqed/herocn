@@ -48,7 +48,7 @@ export default function DrawerDirection() {
 							</DrawerDescription>
 						</DrawerHeader>
 						<div className="flex-1 p-4">
-							<div className="size-full rounded-2xl bg-muted group-data-[swipe-axis=x]/drawer-content:size-full group-data-[swipe-axis=y]/drawer-content:h-64 group-data-[swipe-axis=y]/drawer-content:w-full" />
+							<div className="bg-muted size-full rounded-2xl group-data-[swipe-axis=x]/drawer-content:size-full group-data-[swipe-axis=y]/drawer-content:h-64 group-data-[swipe-axis=y]/drawer-content:w-full" />
 						</div>
 						<DrawerFooter>
 							<DrawerClose render={<Button className="secondary" />}>

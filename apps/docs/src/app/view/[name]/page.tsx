@@ -54,7 +54,7 @@ export default async function BlockViewPage({
 	}
 
 	return (
-		<div className="min-h-svh bg-background">
+		<div className="bg-background min-h-svh">
 			<Suspense>
 				<Component />
 			</Suspense>

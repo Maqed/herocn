@@ -56,8 +56,8 @@ function InputOTPSlot({
 			data-filled={char !== null}
 			className={cn(
 				"relative flex h-10 w-9.5 flex-none items-center justify-center",
-				"rounded-xl bg-input text-foreground shadow-xs",
-				"font-semibold text-sm outline-none",
+				"bg-input text-foreground rounded-xl shadow-xs",
+				"text-sm font-semibold outline-none",
 				"transition motion-reduce:transition-none",
 				"data-[active=true]:focus-field-ring data-[active=true]:z-10",
 				"aria-invalid:invalid-field-ring",
@@ -73,7 +73,7 @@ function InputOTPSlot({
 			)}
 			{!char && hasFakeCaret && (
 				<div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-					<div className="h-4 w-[2px] animate-caret-blink rounded-sm bg-foreground" />
+					<div className="animate-caret-blink bg-foreground h-4 w-[2px] rounded-sm" />
 				</div>
 			)}
 		</div>
@@ -84,7 +84,7 @@ function InputOTPSeparator({ ...props }: React.ComponentProps<"div">) {
 	return (
 		<div
 			data-slot="input-otp-separator"
-			className="h-[2px] w-[6px] shrink-0 rounded-sm bg-border"
+			className="bg-border h-[2px] w-[6px] shrink-0 rounded-sm"
 			role="separator"
 			{...props}
 		/>

@@ -162,7 +162,7 @@ export default function MessageScrollerLoadHistory() {
 						</p>
 					</CardFooter>
 				</Card>
-				<div className="mx-auto max-w-sm text-balance px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground mx-auto max-w-sm px-0.5 text-center text-xs text-balance">
 					Click Load History to load the entire conversation
 				</div>
 			</div>

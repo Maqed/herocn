@@ -23,14 +23,14 @@ export function SavingsTargets() {
 					{rows.map((row) => (
 						<div
 							key={row}
-							className="flex flex-col gap-3 rounded-xl bg-muted p-4"
+							className="bg-muted flex flex-col gap-3 rounded-xl p-4"
 						>
-							<Skeleton className="h-3 w-24 rounded-md bg-muted-foreground/15" />
-							<Skeleton className="h-8 w-36 rounded-md bg-muted-foreground/15" />
-							<Skeleton className="h-2 w-full rounded-full bg-muted-foreground/15" />
+							<Skeleton className="bg-muted-foreground/15 h-3 w-24 rounded-md" />
+							<Skeleton className="bg-muted-foreground/15 h-8 w-36 rounded-md" />
+							<Skeleton className="bg-muted-foreground/15 h-2 w-full rounded-full" />
 							<div className="flex items-center justify-between">
-								<Skeleton className="h-3 w-24 rounded-md bg-muted-foreground/15" />
-								<Skeleton className="h-3 w-20 rounded-md bg-muted-foreground/15" />
+								<Skeleton className="bg-muted-foreground/15 h-3 w-24 rounded-md" />
+								<Skeleton className="bg-muted-foreground/15 h-3 w-20 rounded-md" />
 							</div>
 						</div>
 					))}

@@ -43,10 +43,10 @@ export function ContributionHistory() {
 						>
 							<div
 								data-index={index}
-								className="min-h-2 rounded-lg data-[index=0]:bg-chart-1 data-[index=1]:bg-chart-2 data-[index=2]:bg-chart-3 data-[index=3]:bg-chart-4 data-[index=4]:bg-chart-5 data-[index=5]:bg-chart-6"
+								className="data-[index=0]:bg-chart-1 data-[index=1]:bg-chart-2 data-[index=2]:bg-chart-3 data-[index=3]:bg-chart-4 data-[index=4]:bg-chart-5 data-[index=5]:bg-chart-6 min-h-2 rounded-lg"
 								style={{ height: `${(item.amount / maxAmount) * 100}%` }}
 							/>
-							<span className="text-center text-muted-foreground text-xs">
+							<span className="text-muted-foreground text-center text-xs">
 								{item.month}
 							</span>
 						</div>
@@ -57,10 +57,10 @@ export function ContributionHistory() {
 				<div className="grid w-full grid-cols-1 gap-3 xl:grid-cols-2">
 					<Item variant="secondary" className="flex-col items-stretch">
 						<ItemContent className="gap-1">
-							<ItemDescription className="font-medium text-muted-foreground text-xs uppercase tracking-wider">
+							<ItemDescription className="text-muted-foreground text-xs font-medium tracking-wider uppercase">
 								Upcoming
 							</ItemDescription>
-							<span className="cn-font-heading font-semibold text-base">
+							<span className="cn-font-heading text-base font-semibold">
 								May 2024
 							</span>
 							<span className="text-muted-foreground text-sm">Scheduled</span>
@@ -71,10 +71,10 @@ export function ContributionHistory() {
 						className="hidden flex-col items-stretch xl:flex"
 					>
 						<ItemContent className="gap-1">
-							<ItemDescription className="font-medium text-muted-foreground text-xs uppercase tracking-wider">
+							<ItemDescription className="text-muted-foreground text-xs font-medium tracking-wider uppercase">
 								Savings Plan
 							</ItemDescription>
-							<span className="cn-font-heading font-semibold text-base">
+							<span className="cn-font-heading text-base font-semibold">
 								Accelerated
 							</span>
 							<span className="text-muted-foreground text-sm">Recurring</span>

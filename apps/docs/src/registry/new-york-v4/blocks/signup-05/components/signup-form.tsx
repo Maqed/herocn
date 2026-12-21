@@ -31,7 +31,7 @@ export function SignupForm({
 							</div>
 							<span className="sr-only">Acme Inc.</span>
 						</a>
-						<h1 className="font-bold text-xl">Welcome to Acme Inc.</h1>
+						<h1 className="text-xl font-bold">Welcome to Acme Inc.</h1>
 						<FieldDescription>
 							Already have an account? <a href="#">Sign in</a>
 						</FieldDescription>

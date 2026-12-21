@@ -117,7 +117,7 @@ export default function MessageScrollerCommands() {
 						</MessageScroller>
 					</CardContent>
 				</Card>
-				<div className="mx-auto max-w-sm text-balance px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground mx-auto max-w-sm px-0.5 text-center text-xs text-balance">
 					Use the controls to jump to any message in the conversation.
 				</div>
 			</div>

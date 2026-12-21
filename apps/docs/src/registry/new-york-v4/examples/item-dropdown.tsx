@@ -52,7 +52,7 @@ export default function ItemDropdown() {
 						<DropdownMenuItem key={person.username}>
 							<Item
 								size="xs"
-								className="w-full p-2 shadow-none group-hover/dropdown-menu-item:bg-accent"
+								className="group-hover/dropdown-menu-item:bg-accent w-full p-2 shadow-none"
 							>
 								<ItemMedia>
 									<Avatar className="size-8">

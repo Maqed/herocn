@@ -32,14 +32,14 @@ export function ComponentPreview({
 					alt={name}
 					width={1440}
 					height={900}
-					className="absolute top-0 left-0 z-20 w-[970px] max-w-none bg-background sm:w-[1280px] md:hidden dark:hidden md:dark:hidden"
+					className="bg-background absolute top-0 left-0 z-20 w-[970px] max-w-none sm:w-[1280px] md:hidden dark:hidden md:dark:hidden"
 				/>
 				<Image
 					src={`/r/styles/new-york-v4/${name}-dark.png`}
 					alt={name}
 					width={1440}
 					height={900}
-					className="absolute top-0 left-0 z-20 hidden w-[970px] max-w-none bg-background sm:w-[1280px] md:hidden dark:block md:dark:hidden"
+					className="bg-background absolute top-0 left-0 z-20 hidden w-[970px] max-w-none sm:w-[1280px] md:hidden dark:block md:dark:hidden"
 				/>
 			</div>
 		);
@@ -48,7 +48,7 @@ export function ComponentPreview({
 			return (
 				<figure className="flex flex-col gap-4">
 					{content}
-					<figcaption className="text-center text-muted-foreground text-sm">
+					<figcaption className="text-muted-foreground text-center text-sm">
 						{caption}
 					</figcaption>
 				</figure>
@@ -64,7 +64,7 @@ export function ComponentPreview({
 		return (
 			<p className="text-muted-foreground text-sm">
 				Component{" "}
-				<code className="relative rounded bg-muted px-[0.3rem] py-[0.2rem] font-mono text-sm">
+				<code className="bg-muted relative rounded px-[0.3rem] py-[0.2rem] font-mono text-sm">
 					{name}
 				</code>{" "}
 				not found in registry.
@@ -99,7 +99,7 @@ export function ComponentPreview({
 				className="flex flex-col data-[hide-code=true]:gap-4"
 			>
 				{content}
-				<figcaption className="-mt-8 text-center text-muted-foreground text-sm data-[hide-code=true]:mt-0">
+				<figcaption className="text-muted-foreground -mt-8 text-center text-sm data-[hide-code=true]:mt-0">
 					{caption}
 				</figcaption>
 			</figure>

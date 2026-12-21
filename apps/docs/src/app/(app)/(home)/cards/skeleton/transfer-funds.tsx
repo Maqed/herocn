@@ -30,20 +30,20 @@ export function TransferFunds() {
 					<Skeleton className="h-3 w-20 rounded-md" />
 					<Skeleton className="h-9 w-full rounded-lg" />
 				</div>
-				<div className="flex flex-col gap-3 rounded-xl bg-muted p-4">
+				<div className="bg-muted flex flex-col gap-3 rounded-xl p-4">
 					<div className="flex items-center justify-between">
-						<Skeleton className="h-4 w-28 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-4 w-24 rounded-md bg-muted-foreground/15" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-28 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-24 rounded-md" />
 					</div>
-					<Skeleton className="h-px w-full rounded-none bg-muted-foreground/15" />
+					<Skeleton className="bg-muted-foreground/15 h-px w-full rounded-none" />
 					<div className="flex items-center justify-between">
-						<Skeleton className="h-4 w-28 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-4 w-12 rounded-md bg-muted-foreground/15" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-28 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-12 rounded-md" />
 					</div>
-					<Skeleton className="h-px w-full rounded-none bg-muted-foreground/15" />
+					<Skeleton className="bg-muted-foreground/15 h-px w-full rounded-none" />
 					<div className="flex items-center justify-between">
-						<Skeleton className="h-4 w-24 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-4 w-20 rounded-md bg-muted-foreground/15" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-24 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-4 w-20 rounded-md" />
 					</div>
 				</div>
 			</CardContent>

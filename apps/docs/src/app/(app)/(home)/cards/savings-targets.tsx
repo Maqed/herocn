@@ -33,10 +33,10 @@ export function SavingsTargets() {
 						className="flex-col items-stretch"
 					>
 						<ItemContent className="gap-3">
-							<ItemDescription className="cn-font-heading font-medium text-muted-foreground text-xs uppercase tracking-wider">
+							<ItemDescription className="cn-font-heading text-muted-foreground text-xs font-medium tracking-wider uppercase">
 								Retirement
 							</ItemDescription>
-							<span className="font-semibold text-3xl tabular-nums">
+							<span className="text-3xl font-semibold tabular-nums">
 								$420,000
 							</span>
 							<Progress value={65} aria-label="Retirement savings progress" />
@@ -45,7 +45,7 @@ export function SavingsTargets() {
 							<span className="text-muted-foreground text-sm">
 								65% achieved
 							</span>
-							<span className="font-medium text-sm tabular-nums">$273,000</span>
+							<span className="text-sm font-medium tabular-nums">$273,000</span>
 						</ItemFooter>
 					</Item>
 					<Item
@@ -54,10 +54,10 @@ export function SavingsTargets() {
 						className="flex-col items-stretch"
 					>
 						<ItemContent className="gap-3">
-							<ItemDescription className="cn-font-heading font-medium text-muted-foreground text-xs uppercase tracking-wider">
+							<ItemDescription className="cn-font-heading text-muted-foreground text-xs font-medium tracking-wider uppercase">
 								Real Estate
 							</ItemDescription>
-							<span className="font-semibold text-3xl tabular-nums">
+							<span className="text-3xl font-semibold tabular-nums">
 								$85,000
 							</span>
 							<Progress value={32} aria-label="Real estate savings progress" />
@@ -66,7 +66,7 @@ export function SavingsTargets() {
 							<span className="text-muted-foreground text-sm">
 								32% achieved
 							</span>
-							<span className="font-medium text-sm tabular-nums">$27,200</span>
+							<span className="text-sm font-medium tabular-nums">$27,200</span>
 						</ItemFooter>
 					</Item>
 				</ItemGroup>

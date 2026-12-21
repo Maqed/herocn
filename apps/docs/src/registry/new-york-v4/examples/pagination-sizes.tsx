@@ -12,7 +12,7 @@ export default function PaginationSizes() {
 		<div className="flex flex-col gap-6">
 			{sizes.map((size) => (
 				<div key={size} className="flex flex-col gap-2">
-					<span className="font-medium text-sm">size="{size}"</span>
+					<span className="text-sm font-medium">size="{size}"</span>
 					<Pagination>
 						<PaginationContent>
 							<PaginationItem>

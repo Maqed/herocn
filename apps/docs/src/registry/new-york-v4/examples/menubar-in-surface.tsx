@@ -12,7 +12,7 @@ import { Surface } from "@/registry/new-york-v4/ui/surface";
 export default function MenubarInSurface() {
 	return (
 		<Surface className="flex w-full flex-col gap-3 rounded-3xl p-6">
-			<p className="font-medium text-muted-foreground text-sm">
+			<p className="text-muted-foreground text-sm font-medium">
 				Menubar inside a Surface
 			</p>
 			<Menubar variant="secondary">

@@ -185,7 +185,7 @@ export default function MessageScrollerAnchoring() {
 					</Button>
 				</CardFooter>
 			</Card>
-			<div className="mx-auto max-w-xs px-0.5 text-center text-muted-foreground text-xs">
+			<div className="text-muted-foreground mx-auto max-w-xs px-0.5 text-center text-xs">
 				Toggle the anchor role, then send messages to compare where turns
 				settle.
 			</div>

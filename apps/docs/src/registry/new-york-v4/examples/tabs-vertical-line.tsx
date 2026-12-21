@@ -14,22 +14,22 @@ export function TabsVerticalLine() {
 				<TabsTrigger value="notifications">Notifications</TabsTrigger>
 			</TabsList>
 			<TabsContent value="account">
-				<p className="font-medium text-sm">Account Settings</p>
-				<p className="mt-1 text-muted-foreground text-sm">
+				<p className="text-sm font-medium">Account Settings</p>
+				<p className="text-muted-foreground mt-1 text-sm">
 					Manage your account details, profile information, and connected
 					services.
 				</p>
 			</TabsContent>
 			<TabsContent value="password">
-				<p className="font-medium text-sm">Password & Security</p>
-				<p className="mt-1 text-muted-foreground text-sm">
+				<p className="text-sm font-medium">Password & Security</p>
+				<p className="text-muted-foreground mt-1 text-sm">
 					Update your password and configure two-factor authentication to keep
 					your account secure.
 				</p>
 			</TabsContent>
 			<TabsContent value="notifications">
-				<p className="font-medium text-sm">Notification Preferences</p>
-				<p className="mt-1 text-muted-foreground text-sm">
+				<p className="text-sm font-medium">Notification Preferences</p>
+				<p className="text-muted-foreground mt-1 text-sm">
 					Choose how and when you receive email, push, and in-app notifications.
 				</p>
 			</TabsContent>

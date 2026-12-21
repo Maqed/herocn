@@ -14,7 +14,7 @@ function Card({
 			data-slot="card"
 			data-size={size}
 			className={cn(
-				"group/card relative flex flex-col gap-3 overflow-hidden rounded-3xl bg-surface p-4 text-card-foreground text-sm shadow-(--surface-shadow) has-[>img:first-child]:p-0 has-data-[slot=card-footer]:pb-0 data-[size=sm]:gap-3 data-[size=sm]:py-3 data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl",
+				"group/card bg-surface text-card-foreground relative flex flex-col gap-3 overflow-hidden rounded-3xl p-4 text-sm shadow-(--surface-shadow) has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:p-0 data-[size=sm]:gap-3 data-[size=sm]:py-3 data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl",
 				variant === "transparent" && "bg-transparent shadow-none",
 				variant === "secondary" && "bg-surface-secondary shadow-none",
 				variant === "tertiary" && "bg-surface-tertiary shadow-none",
@@ -30,7 +30,7 @@ function CardHeader({ className, ...props }: React.ComponentProps<"div">) {
 		<div
 			data-slot="card-header"
 			className={cn(
-				"group/card-header @container/card-header grid auto-rows-min items-start gap-1 rounded-t-xl has-data-[slot=card-action]:grid-cols-[1fr_auto] has-data-[slot=card-description]:grid-rows-[auto_auto] group-has-[img:first-child]/card:px-4 group-data-[size=sm]/card:group-has-[img:first-child]:px-3 [.border-b]:pb-4 group-data-[size=sm]/card:[.border-b]:pb-3",
+				"group/card-header @container/card-header grid auto-rows-min items-start gap-1 rounded-t-xl group-has-[img:first-child]/card:px-4 group-data-[size=sm]/card:group-has-[img:first-child]:px-3 has-data-[slot=card-action]:grid-cols-[1fr_auto] has-data-[slot=card-description]:grid-rows-[auto_auto] [.border-b]:pb-4 group-data-[size=sm]/card:[.border-b]:pb-3",
 				className,
 			)}
 			{...props}
@@ -43,7 +43,7 @@ function CardTitle({ className, ...props }: React.ComponentProps<"div">) {
 		<div
 			data-slot="card-title"
 			className={cn(
-				"font-medium text-foreground text-sm leading-6 group-data-[size=sm]/card:text-xs",
+				"text-foreground text-sm leading-6 font-medium group-data-[size=sm]/card:text-xs",
 				className,
 			)}
 			{...props}

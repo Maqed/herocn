@@ -19,9 +19,9 @@ export function CardsSkeletonDemo() {
 	return (
 		<div
 			data-slot="demo"
-			className="theme-neutral relative flex w-full max-w-none flex-col gap-(--gap) bg-muted p-12 pb-0! 3xl:[--gap:--spacing(8)] [--gap:--spacing(8)] lg:p-8 xl:p-12 dark:bg-muted/30 lg:[--gap:--spacing(6)] min-[1900px]:[--gap:--spacing(10)]!"
+			className="theme-neutral bg-muted 3xl:[--gap:--spacing(8)] dark:bg-muted/30 relative flex w-full max-w-none flex-col gap-(--gap) p-12 pb-0! [--gap:--spacing(8)] min-[1900px]:[--gap:--spacing(10)]! lg:p-8 lg:[--gap:--spacing(6)] xl:p-12"
 		>
-			<div className="relative z-10 mx-auto grid grid-cols-1 gap-(--gap) **:data-[slot=card]:w-full md:max-w-3xl md:grid-cols-2 lg:max-w-none lg:grid-cols-3 xl:max-w-[1600px] 2xl:max-w-[1920px] min-[1400px]:grid-cols-4! min-[1900px]:grid-cols-5!">
+			<div className="relative z-10 mx-auto grid grid-cols-1 gap-(--gap) **:data-[slot=card]:w-full min-[1400px]:grid-cols-4! min-[1900px]:grid-cols-5! md:max-w-3xl md:grid-cols-2 lg:max-w-none lg:grid-cols-3 xl:max-w-[1600px] 2xl:max-w-[1920px]">
 				<div className="flex flex-col items-start gap-(--gap)">
 					<UIElements />
 					<SidebarNav />
@@ -49,8 +49,8 @@ export function CardsSkeletonDemo() {
 					<PowerUsage />
 				</div>
 			</div>
-			<div className="absolute inset-x-0 top-0 z-1 h-80 bg-linear-to-b from-background via-muted to-transparent dark:via-muted/30" />
-			<div className="absolute inset-x-0 bottom-0 z-20 h-80 bg-linear-to-t from-background via-muted to-transparent dark:via-muted/30" />
+			<div className="from-background via-muted dark:via-muted/30 absolute inset-x-0 top-0 z-1 h-80 bg-linear-to-b to-transparent" />
+			<div className="from-background via-muted dark:via-muted/30 absolute inset-x-0 bottom-0 z-20 h-80 bg-linear-to-t to-transparent" />
 		</div>
 	);
 }

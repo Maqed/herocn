@@ -6,14 +6,14 @@ import type * as React from "react";
 import { Button } from "@/registry/new-york-v4/ui/button";
 
 const attachmentVariants = cva(
-	"group/attachment relative flex w-fit min-w-0 max-w-full shrink-0 flex-wrap rounded-2xl border bg-card text-card-foreground transition-[color,background-color,border-color,box-shadow] focus-within:ring-1 focus-within:ring-ring/50 has-[>a,>button]:hover:bg-muted/50 data-[state=error]:border-destructive/30 data-[state=idle]:border-dashed",
+	"group/attachment bg-card text-card-foreground focus-within:ring-ring/50 has-[>a,>button]:hover:bg-muted/50 data-[state=error]:border-destructive/30 relative flex w-fit max-w-full min-w-0 shrink-0 flex-wrap rounded-2xl border transition-[color,background-color,border-color,box-shadow] focus-within:ring-1 data-[state=idle]:border-dashed",
 	{
 		variants: {
 			size: {
 				default:
-					"gap-2.5 text-sm has-data-[slot=attachment-media]:p-2.5 has-data-[slot=attachment-content]:px-3 has-data-[slot=attachment-content]:py-2.5",
-				sm: "gap-3 text-xs has-data-[slot=attachment-media]:p-2 has-data-[slot=attachment-content]:px-2.5 has-data-[slot=attachment-content]:py-2",
-				xs: "gap-2 rounded-xl text-xs has-data-[slot=attachment-media]:p-1.5 has-data-[slot=attachment-content]:px-2 has-data-[slot=attachment-content]:py-1.5",
+					"gap-2.5 text-sm has-data-[slot=attachment-content]:px-3 has-data-[slot=attachment-content]:py-2.5 has-data-[slot=attachment-media]:p-2.5",
+				sm: "gap-3 text-xs has-data-[slot=attachment-content]:px-2.5 has-data-[slot=attachment-content]:py-2 has-data-[slot=attachment-media]:p-2",
+				xs: "gap-2 rounded-xl text-xs has-data-[slot=attachment-content]:px-2 has-data-[slot=attachment-content]:py-1.5 has-data-[slot=attachment-media]:p-1.5",
 			},
 			orientation: {
 				horizontal: "min-w-40 items-center",
@@ -46,7 +46,7 @@ function Attachment({
 }
 
 const attachmentMediaVariants = cva(
-	"relative flex aspect-square w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-muted text-foreground group-data-[orientation=vertical]/attachment:w-full group-data-[size=sm]/attachment:w-8 group-data-[size=xs]/attachment:w-7 group-data-[size=xs]/attachment:rounded-lg group-data-[state=error]/attachment:bg-destructive/10 group-data-[state=error]/attachment:text-destructive group-data-[orientation=vertical]/attachment:*:data-[slot=spinner]:size-6! [&_svg:not([class*='size-'])]:size-4 group-data-[orientation=vertical]/attachment:[&_svg:not([class*='size-'])]:size-6 group-data-[size=xs]/attachment:[&_svg:not([class*='size-'])]:size-3.5 [&_svg]:pointer-events-none",
+	"bg-muted text-foreground group-data-[state=error]/attachment:bg-destructive/10 group-data-[state=error]/attachment:text-destructive relative flex aspect-square w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl group-data-[orientation=vertical]/attachment:w-full group-data-[size=sm]/attachment:w-8 group-data-[size=xs]/attachment:w-7 group-data-[size=xs]/attachment:rounded-lg group-data-[orientation=vertical]/attachment:*:data-[slot=spinner]:size-6! [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 group-data-[orientation=vertical]/attachment:[&_svg:not([class*='size-'])]:size-6 group-data-[size=xs]/attachment:[&_svg:not([class*='size-'])]:size-3.5",
 	{
 		variants: {
 			variant: {
@@ -84,7 +84,7 @@ function AttachmentContent({
 		<div
 			data-slot="attachment-content"
 			className={cn(
-				"min-w-0 max-w-full flex-1 leading-tight group-data-[orientation=vertical]/attachment:px-1.5",
+				"max-w-full min-w-0 flex-1 leading-tight group-data-[orientation=vertical]/attachment:px-1.5",
 				className,
 			)}
 			{...props}
@@ -100,7 +100,7 @@ function AttachmentTitle({
 		<span
 			data-slot="attachment-title"
 			className={cn(
-				"group-data-[state=processing]/attachment:shimmer group-data-[state=uploading]/attachment:shimmer block min-w-0 max-w-full truncate font-medium",
+				"group-data-[state=processing]/attachment:shimmer group-data-[state=uploading]/attachment:shimmer block max-w-full min-w-0 truncate font-medium",
 				className,
 			)}
 			{...props}
@@ -116,7 +116,7 @@ function AttachmentDescription({
 		<span
 			data-slot="attachment-description"
 			className={cn(
-				"mt-1 block min-w-0 truncate text-muted-foreground text-xs group-data-[state=error]/attachment:text-destructive/80",
+				"text-muted-foreground group-data-[state=error]/attachment:text-destructive/80 mt-1 block min-w-0 truncate text-xs",
 				"max-w-full",
 				className,
 			)}
@@ -185,7 +185,7 @@ function AttachmentGroup({ className, ...props }: React.ComponentProps<"div">) {
 		<div
 			data-slot="attachment-group"
 			className={cn(
-				"scroll-fade-x scrollbar-none flex min-w-0 snap-x snap-mandatory scroll-px-1.5 gap-4 overflow-x-auto overscroll-x-contain py-1.5 *:data-[slot=attachment]:flex-none *:data-[slot=attachment]:snap-start",
+				"scroll-fade-x flex min-w-0 snap-x snap-mandatory scroll-px-1.5 scrollbar-none gap-4 overflow-x-auto overscroll-x-contain py-1.5 *:data-[slot=attachment]:flex-none *:data-[slot=attachment]:snap-start",
 				className,
 			)}
 			{...props}

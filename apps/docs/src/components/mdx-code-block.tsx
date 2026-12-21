@@ -230,7 +230,7 @@ export function CodeBlockView({
 					aria-controls={id}
 					onClick={() => setExpanded((prev) => !prev)}
 				>
-					<ChevronDownIcon className="in-aria-expanded:rotate-180 transition-transform" />
+					<ChevronDownIcon className="transition-transform in-aria-expanded:rotate-180" />
 					{expanded ? expandedLabel : collapsedLabel}
 				</Button>
 			</CodeBlockFooter>

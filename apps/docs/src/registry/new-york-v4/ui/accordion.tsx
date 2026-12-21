@@ -18,7 +18,7 @@ function Accordion({
 			className={cn(
 				"group/accordion w-full",
 				"[contain:layout_style]",
-				variant === "surface" && "rounded-3xl bg-surface",
+				variant === "surface" && "bg-surface rounded-3xl",
 				className,
 			)}
 			{...props}
@@ -32,7 +32,7 @@ function AccordionItem({ className, ...props }: AccordionPrimitive.Item.Props) {
 			data-slot="accordion-item"
 			className={cn(
 				"relative border-none",
-				"after:absolute after:start-0 after:bottom-0 after:h-px after:w-full after:rounded-xs after:bg-border",
+				"after:bg-border after:absolute after:start-0 after:bottom-0 after:h-px after:w-full after:rounded-xs",
 				"last:after:content-none",
 				"data-[hide-separator=true]:after:hidden",
 				"group-data-[variant=surface]/accordion:after:start-[3%] group-data-[variant=surface]/accordion:after:w-[94%]",
@@ -56,7 +56,7 @@ function AccordionTrigger({
 				data-slot="accordion-trigger"
 				className={cn(
 					"group/accordion-trigger",
-					"flex flex-1 items-center justify-between px-4 py-4 text-start font-medium text-sm",
+					"flex flex-1 items-center justify-between px-4 py-4 text-start text-sm font-medium",
 					"cursor-pointer select-none",
 					"transition-shadow",
 					"group-data-[variant=secondary]:first:rounded-t-3xl",
@@ -73,7 +73,7 @@ function AccordionTrigger({
 				<ChevronDownIcon
 					data-slot="accordion-trigger-icon"
 					className={cn(
-						"ms-auto size-4 shrink-0 text-muted-foreground",
+						"text-muted-foreground ms-auto size-4 shrink-0",
 						"transition-transform duration-250 motion-reduce:transition-none",
 						"group-aria-expanded/accordion-trigger:-rotate-180",
 					)}
@@ -91,14 +91,14 @@ function AccordionContent({
 	return (
 		<AccordionPrimitive.Panel
 			data-slot="accordion-content"
-			className="h-(--accordion-panel-height) overflow-clip opacity-0 transition-[height,opacity] duration-200 ease-out data-ending-style:h-0 data-starting-style:h-0 data-open:opacity-100 motion-reduce:transition-none"
+			className="h-(--accordion-panel-height) overflow-clip opacity-0 transition-[height,opacity] duration-200 ease-out data-ending-style:h-0 data-open:opacity-100 data-starting-style:h-0 motion-reduce:transition-none"
 			{...props}
 		>
 			<div
 				data-slot="accordion-content-inner"
 				className={cn(
-					"px-4 pt-0 pb-4 text-muted-foreground text-sm",
-					"[&_a]:underline [&_a]:underline-offset-3 [&_a]:hover:text-foreground [&_p:not(:last-child)]:mb-4",
+					"text-muted-foreground px-4 pt-0 pb-4 text-sm",
+					"[&_a]:hover:text-foreground [&_a]:underline [&_a]:underline-offset-3 [&_p:not(:last-child)]:mb-4",
 					className,
 				)}
 			>

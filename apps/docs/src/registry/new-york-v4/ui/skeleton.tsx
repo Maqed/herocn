@@ -2,7 +2,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "cn";
 
 const skeletonAnimationTypes = cva(
-	"skeleton pointer-events-none relative overflow-hidden rounded-sm bg-surface-tertiary/70",
+	"skeleton bg-surface-tertiary/70 pointer-events-none relative overflow-hidden rounded-sm",
 	{
 		variants: {
 			animationType: {

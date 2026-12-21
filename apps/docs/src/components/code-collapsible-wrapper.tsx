@@ -24,7 +24,7 @@ export function CodeCollapsibleWrapper({
 				<Button
 					variant="ghost"
 					size="sm"
-					className="h-7 rounded-md px-2 text-muted-foreground"
+					className="text-muted-foreground h-7 rounded-md px-2"
 					onClick={() => setIsOpened((prev) => !prev)}
 				>
 					{isOpened ? "Collapse" : "Expand"}

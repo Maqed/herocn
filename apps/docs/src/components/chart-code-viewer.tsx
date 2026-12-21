@@ -42,7 +42,7 @@ export function ChartCodeViewer({
 
 	const content = (
 		<Surface variant="secondary" className="flex min-h-0 flex-1 flex-col gap-0">
-			<div className="hidden sm:block [&>div]:rounded-none [&>div]:border-0 [&>div]:border-b [&>div]:shadow-none [&_[data-chart]]:mx-auto [&_[data-chart]]:max-h-[35vh]">
+			<div className="hidden sm:block [&_[data-chart]]:mx-auto [&_[data-chart]]:max-h-[35vh] [&>div]:rounded-none [&>div]:border-0 [&>div]:border-b [&>div]:shadow-none">
 				{children}
 			</div>
 			<div className="flex min-w-0 flex-1 flex-col overflow-hidden">
@@ -51,7 +51,7 @@ export function ChartCodeViewer({
 					className="mt-0 flex h-auto min-w-0 flex-1 flex-col overflow-hidden"
 				>
 					<figcaption
-						className="flex h-12 shrink-0 items-center gap-2 border-b py-2 pr-2 pl-4 text-foreground [&>svg]:size-4 [&>svg]:text-foreground [&>svg]:opacity-70"
+						className="text-foreground [&>svg]:text-foreground flex h-12 shrink-0 items-center gap-2 border-b py-2 pr-2 pl-4 [&>svg]:size-4 [&>svg]:opacity-70"
 						data-language="tsx"
 					>
 						{getIconForLanguageExtension("tsx")}

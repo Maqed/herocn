@@ -39,10 +39,10 @@ export function PowerUsage() {
 							className="flex h-full flex-1 flex-col justify-end gap-1.5"
 						>
 							<div
-								className="min-h-2 rounded-t bg-chart-2"
+								className="bg-chart-2 min-h-2 rounded-t"
 								style={{ height: `${(item.usage / maxUsage) * 100}%` }}
 							/>
-							<span className="text-center text-muted-foreground text-xs">
+							<span className="text-muted-foreground text-center text-xs">
 								{item.hour}
 							</span>
 						</div>
@@ -54,11 +54,11 @@ export function PowerUsage() {
 						<span className="text-muted-foreground text-sm">
 							Currently Using
 						</span>
-						<span className="font-semibold text-lg tabular-nums">3.4 kW</span>
+						<span className="text-lg font-semibold tabular-nums">3.4 kW</span>
 					</div>
 					<div className="flex flex-col gap-0.5">
 						<span className="text-muted-foreground text-sm">Solar Gen</span>
-						<span className="font-semibold text-lg tabular-nums">+1.2 kW</span>
+						<span className="text-lg font-semibold tabular-nums">+1.2 kW</span>
 					</div>
 				</div>
 			</CardContent>

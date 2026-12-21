@@ -2,7 +2,7 @@ import { AspectRatio } from "@/registry/new-york-v4/ui/aspect-ratio";
 
 export default function AspectRatioDemo() {
 	return (
-		<AspectRatio ratio={16 / 9} className="w-full max-w-sm rounded-lg bg-muted">
+		<AspectRatio ratio={16 / 9} className="bg-muted w-full max-w-sm rounded-lg">
 			<img
 				src="https://avatar.vercel.sh/shadcn1"
 				alt="Aspect ratio demo"

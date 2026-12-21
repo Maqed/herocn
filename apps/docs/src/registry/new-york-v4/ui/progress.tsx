@@ -36,8 +36,8 @@ function ProgressTrack({ className, ...props }: ProgressPrimitive.Track.Props) {
 	return (
 		<ProgressPrimitive.Track
 			className={cn(
-				"relative flex w-full items-center overflow-x-hidden rounded-sm bg-default",
-				"group-data-[size=default]/progress:h-2 group-data-[size=lg]/progress:h-3 group-data-[size=sm]/progress:h-1 group-data-[size=lg]/progress:rounded-md group-data-[size=sm]/progress:rounded-xs",
+				"bg-default relative flex w-full items-center overflow-x-hidden rounded-sm",
+				"group-data-[size=default]/progress:h-2 group-data-[size=lg]/progress:h-3 group-data-[size=lg]/progress:rounded-md group-data-[size=sm]/progress:h-1 group-data-[size=sm]/progress:rounded-xs",
 				className,
 			)}
 			data-slot="progress-track"
@@ -71,7 +71,7 @@ function ProgressIndicator({
 function ProgressLabel({ className, ...props }: ProgressPrimitive.Label.Props) {
 	return (
 		<ProgressPrimitive.Label
-			className={cn("font-medium text-sm", className)}
+			className={cn("text-sm font-medium", className)}
 			data-slot="progress-label"
 			{...props}
 		/>

@@ -1,4 +1,5 @@
 ---
+
 description: Guide for adding new components to the herocn registry
 globs: apps/docs/src/registry/**
 alwaysApply: false

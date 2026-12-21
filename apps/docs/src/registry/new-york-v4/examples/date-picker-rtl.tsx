@@ -72,7 +72,7 @@ export default function DatePickerRtl() {
 					<Button
 						variant="tertiary"
 						data-empty={!date}
-						className="w-[212px] justify-between text-left font-normal data-[empty=true]:text-muted-foreground"
+						className="data-[empty=true]:text-muted-foreground w-[212px] justify-between text-left font-normal"
 						dir={dir}
 					/>
 				}

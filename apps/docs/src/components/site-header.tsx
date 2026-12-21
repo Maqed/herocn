@@ -11,9 +11,9 @@ export function SiteHeader() {
 	const pageTree = source.pageTree;
 
 	return (
-		<header className="sticky top-0 z-50 w-full bg-background py-2">
+		<header className="bg-background sticky top-0 z-50 w-full py-2">
 			<div className="container-wrapper 3xl:fixed:px-0 px-6">
-				<div className="3xl:fixed:container flex h-(--header-height) items-center **:data-[slot=separator]:data-[orientation=vertical]:self-auto **:data-[slot=separator]:h-4!">
+				<div className="3xl:fixed:container flex h-(--header-height) items-center **:data-[slot=separator]:h-4! **:data-[slot=separator]:data-[orientation=vertical]:self-auto">
 					<MobileNav
 						tree={pageTree}
 						items={siteConfig.navItems}

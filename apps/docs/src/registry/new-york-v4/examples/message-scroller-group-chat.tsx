@@ -183,7 +183,7 @@ export default function MessageScrollerGroupChat() {
 						</p>
 					</CardFooter>
 				</Card>
-				<div className="mx-auto max-w-sm text-balance px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground mx-auto max-w-sm px-0.5 text-center text-xs text-balance">
 					When a user joins, a marker is created. scrollAnchor on the marker
 					marks it as the next turn
 				</div>

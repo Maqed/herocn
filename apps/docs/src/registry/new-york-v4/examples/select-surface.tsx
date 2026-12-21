@@ -18,8 +18,8 @@ const items = [
 export default function SelectSurface() {
 	return (
 		<Surface className="w-full max-w-sm rounded-3xl border p-4">
-			<h4 className="font-medium text-sm">Appearance</h4>
-			<p className="mt-1 text-muted-foreground text-sm">
+			<h4 className="text-sm font-medium">Appearance</h4>
+			<p className="text-muted-foreground mt-1 text-sm">
 				Choose how the interface looks on this device.
 			</p>
 			<div className="mt-4">

@@ -118,19 +118,19 @@ export function TransferFunds() {
 								<span className="text-muted-foreground text-sm">
 									Estimated arrival
 								</span>
-								<span className="font-medium text-sm">Today, Apr 14</span>
+								<span className="text-sm font-medium">Today, Apr 14</span>
 							</div>
 							<Separator />
 							<div className="flex items-center justify-between">
 								<span className="text-muted-foreground text-sm">
 									Transaction fee
 								</span>
-								<span className="font-medium text-sm tabular-nums">$0.00</span>
+								<span className="text-sm font-medium tabular-nums">$0.00</span>
 							</div>
 							<Separator />
 							<div className="flex items-center justify-between">
-								<span className="font-medium text-sm">Total amount</span>
-								<span className="font-semibold text-sm tabular-nums">
+								<span className="text-sm font-medium">Total amount</span>
+								<span className="text-sm font-semibold tabular-nums">
 									$1,200.00
 								</span>
 							</div>

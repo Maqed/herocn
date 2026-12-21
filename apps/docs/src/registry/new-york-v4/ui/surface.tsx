@@ -2,7 +2,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "cn";
 
 export const surfaceVariants = cva(
-	"group/surface relative border-none text-foreground",
+	"group/surface text-foreground relative border-none",
 	{
 		variants: {
 			variant: {

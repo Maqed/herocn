@@ -18,8 +18,8 @@ npx skills add herocn/skills --skill herocn-design
 
 ## Skills
 
-| Skill | What it does |
-| --- | --- |
+| Skill                                       | What it does                                                                                           |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | [`herocn-design`](./herocn-design/SKILL.md) | Design rules for composing herocn primitives, such as which variant form controls use on each surface. |
 
 ## License

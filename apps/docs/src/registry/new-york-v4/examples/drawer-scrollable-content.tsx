@@ -37,10 +37,10 @@ export default function DrawerScrollableContent() {
 							<Surface
 								key={item.title}
 								variant="secondary"
-								className="rounded-3xl p-6 font-medium text-sm"
+								className="rounded-3xl p-6 text-sm font-medium"
 							>
 								{item.title}
-								<p className="mt-1 font-normal text-muted-foreground">
+								<p className="text-muted-foreground mt-1 font-normal">
 									{item.description}
 								</p>
 							</Surface>

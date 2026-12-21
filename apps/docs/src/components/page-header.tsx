@@ -10,7 +10,7 @@ function PageHeader({
 			className={cn("border-border/50 dark:border-border", className)}
 			{...props}
 		>
-			<div className="mx-auto flex w-full 3xl:fixed:max-w-[calc(var(--breakpoint-2xl)+2rem)] items-center justify-center">
+			<div className="3xl:fixed:max-w-[calc(var(--breakpoint-2xl)+2rem)] mx-auto flex w-full items-center justify-center">
 				<div className="container flex flex-col items-center gap-2 px-6 py-8 text-center md:py-16 lg:py-20 xl:gap-4">
 					{children}
 				</div>
@@ -26,7 +26,7 @@ function PageHeaderHeading({
 	return (
 		<h1
 			className={cn(
-				"max-w-3xl text-balance font-bold text-[1.7rem] leading-tight tracking-tighter lg:text-5xl",
+				"max-w-3xl text-[1.7rem] leading-tight font-bold tracking-tighter text-balance lg:text-5xl",
 				className,
 			)}
 			{...props}
@@ -41,7 +41,7 @@ function PageHeaderDescription({
 	return (
 		<p
 			className={cn(
-				"max-w-4xl text-pretty text-base text-foreground sm:text-lg",
+				"text-foreground max-w-4xl text-base text-pretty sm:text-lg",
 				className,
 			)}
 			{...props}

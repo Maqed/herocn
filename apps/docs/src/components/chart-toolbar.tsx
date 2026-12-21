@@ -25,7 +25,7 @@ export function ChartToolbar({
 } & React.ComponentProps<"div">) {
 	return (
 		<div className={cn("flex items-center gap-2", className)}>
-			<div className="flex items-center gap-1.5 pl-1 text-[13px] text-muted-foreground [&>svg]:size-3.5">
+			<div className="text-muted-foreground flex items-center gap-1.5 pl-1 text-[13px] [&>svg]:size-3.5">
 				<ChartTitle chart={chart} />
 			</div>
 			<div className="ml-auto flex items-center gap-2">

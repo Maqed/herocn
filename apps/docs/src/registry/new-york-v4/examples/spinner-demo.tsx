@@ -6,7 +6,7 @@ export default function SpinnerDemo() {
 		<Surface className="flex w-full max-w-sm items-center gap-3 rounded-3xl p-6">
 			<Spinner />
 			<div className="flex min-w-0 flex-1 flex-col">
-				<span className="truncate font-medium text-base">
+				<span className="truncate text-base font-medium">
 					Processing payment...
 				</span>
 				<span className="text-muted-foreground text-sm">Please wait</span>

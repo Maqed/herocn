@@ -148,9 +148,9 @@ function DragHandle({ id }: { id: number }) {
 			{...listeners}
 			variant="ghost"
 			size="icon"
-			className="size-7 text-muted-foreground hover:bg-transparent"
+			className="text-muted-foreground size-7 hover:bg-transparent"
 		>
-			<GripVerticalIcon className="size-3 text-muted-foreground" />
+			<GripVerticalIcon className="text-muted-foreground size-3" />
 			<span className="sr-only">Drag to reorder</span>
 		</Button>
 	);
@@ -200,7 +200,7 @@ const columns = columnHelper.columns([
 		header: "Section Type",
 		cell: ({ row }) => (
 			<div className="w-32">
-				<Badge className="px-1.5 text-muted-foreground">
+				<Badge className="text-muted-foreground px-1.5">
 					{row.original.type}
 				</Badge>
 			</div>
@@ -211,7 +211,7 @@ const columns = columnHelper.columns([
 		cell: ({ row }) => (
 			<Badge
 				variant={row.original.status === "Done" ? "success" : "default"}
-				className="px-1.5 text-muted-foreground"
+				className="text-muted-foreground px-1.5"
 			>
 				{row.original.status === "Done" ? (
 					<CircleCheckIcon className="fill-green-500 dark:fill-green-400" />
@@ -239,7 +239,7 @@ const columns = columnHelper.columns([
 					Target
 				</Label>
 				<Input
-					className="h-8 w-16 border-transparent bg-transparent text-right shadow-none hover:bg-input/30 focus-visible:border focus-visible:bg-background dark:bg-transparent dark:focus-visible:bg-input/30 dark:hover:bg-input/30"
+					className="hover:bg-input/30 focus-visible:bg-background dark:focus-visible:bg-input/30 dark:hover:bg-input/30 h-8 w-16 border-transparent bg-transparent text-right shadow-none focus-visible:border dark:bg-transparent"
 					defaultValue={row.original.target}
 					id={`${row.original.id}-target`}
 				/>
@@ -263,7 +263,7 @@ const columns = columnHelper.columns([
 					Limit
 				</Label>
 				<Input
-					className="h-8 w-16 border-transparent bg-transparent text-right shadow-none hover:bg-input/30 focus-visible:border focus-visible:bg-background dark:bg-transparent dark:focus-visible:bg-input/30 dark:hover:bg-input/30"
+					className="hover:bg-input/30 focus-visible:bg-background dark:focus-visible:bg-input/30 dark:hover:bg-input/30 h-8 w-16 border-transparent bg-transparent text-right shadow-none focus-visible:border dark:bg-transparent"
 					defaultValue={row.original.limit}
 					id={`${row.original.id}-limit`}
 				/>
@@ -315,7 +315,7 @@ const columns = columnHelper.columns([
 					render={
 						<Button
 							variant="ghost"
-							className="flex size-8 text-muted-foreground data-open:bg-muted"
+							className="text-muted-foreground data-open:bg-muted flex size-8"
 							size="icon"
 						/>
 					}
@@ -436,7 +436,7 @@ export function DataTable({
 					]}
 				>
 					<SelectTrigger
-						className="flex @4xl/main:hidden w-fit"
+						className="flex w-fit @4xl/main:hidden"
 						id="view-selector"
 					>
 						<SelectValue placeholder="Select a view" />
@@ -450,7 +450,7 @@ export function DataTable({
 						</SelectGroup>
 					</SelectContent>
 				</Select>
-				<TabsList className="@4xl/main:flex hidden **:data-[slot=badge]:size-5 **:data-[slot=badge]:rounded-full **:data-[slot=badge]:bg-muted-foreground/30 **:data-[slot=badge]:px-1">
+				<TabsList className="**:data-[slot=badge]:bg-muted-foreground/30 hidden **:data-[slot=badge]:size-5 **:data-[slot=badge]:rounded-full **:data-[slot=badge]:px-1 @4xl/main:flex">
 					<TabsTrigger value="outline">Outline</TabsTrigger>
 					<TabsTrigger value="past-performance">
 						Past Performance <Badge>3</Badge>
@@ -511,7 +511,7 @@ export function DataTable({
 					id={sortableId}
 				>
 					<Table>
-						<TableHeader className="sticky top-0 z-10 bg-muted">
+						<TableHeader className="bg-muted sticky top-0 z-10">
 							{table.getHeaderGroups().map((headerGroup) => (
 								<TableRow key={headerGroup.id}>
 									{headerGroup.headers.map((header) => {
@@ -550,13 +550,13 @@ export function DataTable({
 					</Table>
 				</DndContext>
 				<div className="flex items-center justify-between px-4">
-					<div className="hidden flex-1 text-muted-foreground text-sm lg:flex">
+					<div className="text-muted-foreground hidden flex-1 text-sm lg:flex">
 						{table.getFilteredSelectedRowModel().rows.length} of{" "}
 						{table.getFilteredRowModel().rows.length} row(s) selected.
 					</div>
 					<div className="flex w-full items-center gap-8 lg:w-fit">
 						<div className="hidden items-center gap-2 lg:flex">
-							<Label htmlFor="rows-per-page" className="font-medium text-sm">
+							<Label htmlFor="rows-per-page" className="text-sm font-medium">
 								Rows per page
 							</Label>
 							<Select
@@ -583,7 +583,7 @@ export function DataTable({
 								</SelectContent>
 							</Select>
 						</div>
-						<div className="flex w-fit items-center justify-center font-medium text-sm">
+						<div className="flex w-fit items-center justify-center text-sm font-medium">
 							Page {table.state.pagination.pageIndex + 1} of{" "}
 							{table.getPageCount()}
 						</div>
@@ -699,7 +699,7 @@ function TableCellViewer({ item }: { item: z.infer<typeof schema> }) {
 				render={
 					<Button
 						variant="link"
-						className="w-fit px-0 text-left text-foreground"
+						className="text-foreground w-fit px-0 text-left"
 					/>
 				}
 			>
@@ -757,7 +757,7 @@ function TableCellViewer({ item }: { item: z.infer<typeof schema> }) {
 							</ChartContainer>
 							<Separator />
 							<div className="grid gap-2">
-								<div className="flex gap-2 font-medium leading-none">
+								<div className="flex gap-2 leading-none font-medium">
 									Trending up by 5.2% this month{" "}
 									<TrendingUpIcon className="size-4" />
 								</div>

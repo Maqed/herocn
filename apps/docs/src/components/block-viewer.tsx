@@ -151,10 +151,10 @@ function BlockViewerToolbar() {
 					<TabsTrigger value="code">Code</TabsTrigger>
 				</TabsList>
 			</Tabs>
-			<Separator orientation="vertical" className="self-center! h-4!" />
+			<Separator orientation="vertical" className="h-4! self-center!" />
 			<a
 				href={`#${item.name}`}
-				className="flex-1 text-center font-medium text-sm underline-offset-2 hover:underline md:flex-auto md:text-left"
+				className="flex-1 text-center text-sm font-medium underline-offset-2 hover:underline md:flex-auto md:text-left"
 			>
 				{item.description?.replace(/\.$/, "")}
 			</a>
@@ -182,7 +182,7 @@ function BlockViewerToolbar() {
 						<ToggleGroupItem value="30%" title="Mobile">
 							<Smartphone />
 						</ToggleGroupItem>
-						<Separator orientation="vertical" className="self-center! h-4!" />
+						<Separator orientation="vertical" className="h-4! self-center!" />
 						<Button
 							size="icon"
 							variant="ghost"
@@ -200,7 +200,7 @@ function BlockViewerToolbar() {
 								</Link>
 							}
 						/>
-						<Separator orientation="vertical" className="self-center! h-4!" />
+						<Separator orientation="vertical" className="h-4! self-center!" />
 						<Button
 							size="icon"
 							variant="ghost"
@@ -213,7 +213,7 @@ function BlockViewerToolbar() {
 						</Button>
 					</ToggleGroup>
 				</div>
-				<Separator orientation="vertical" className="self-center! mx-1 h-4!" />
+				<Separator orientation="vertical" className="mx-1 h-4! self-center!" />
 				<Button
 					variant="outline"
 					className="w-fit gap-1 px-2 shadow-none"
@@ -244,7 +244,7 @@ function BlockViewerIframe({ className }: { className?: string }) {
 			src={`/view/${item.name}`}
 			height={item.meta?.iframeHeight ?? 930}
 			loading="lazy"
-			className={`no-scrollbar relative z-20 w-full bg-background ${className ?? ""}`}
+			className={`no-scrollbar bg-background relative z-20 w-full ${className ?? ""}`}
 		/>
 	);
 }
@@ -258,17 +258,17 @@ function BlockViewerView() {
 				<div className="absolute inset-0 right-4 [background-image:radial-gradient(#d4d4d4_1px,transparent_1px)] [background-size:20px_20px] dark:[background-image:radial-gradient(#404040_1px,transparent_1px)]" />
 				<ResizablePanelGroup
 					orientation="horizontal"
-					className="relative z-10 after:absolute after:inset-0 after:right-3 after:z-0 after:rounded-xl after:bg-surface/50"
+					className="after:bg-surface/50 relative z-10 after:absolute after:inset-0 after:right-3 after:z-0 after:rounded-xl"
 				>
 					<ResizablePanel
 						panelRef={resizablePanelRef}
-						className="relative aspect-[4/2.5] overflow-hidden rounded-lg border bg-background md:aspect-auto md:rounded-xl"
+						className="bg-background relative aspect-[4/2.5] overflow-hidden rounded-lg border md:aspect-auto md:rounded-xl"
 						defaultSize="100%"
 						minSize="30%"
 					>
 						<BlockViewerIframe />
 					</ResizablePanel>
-					<ResizableHandle className="relative hidden w-3 bg-transparent p-0 after:absolute after:top-1/2 after:right-0 after:h-8 after:w-[6px] after:translate-x-[-1px] after:-translate-y-1/2 after:rounded-full after:bg-border after:transition-all after:hover:h-10 md:block" />
+					<ResizableHandle className="after:bg-border relative hidden w-3 bg-transparent p-0 after:absolute after:top-1/2 after:right-0 after:h-8 after:w-[6px] after:translate-x-[-1px] after:-translate-y-1/2 after:rounded-full after:transition-all after:hover:h-10 md:block" />
 					<ResizablePanel defaultSize="0%" minSize="0%" />
 				</ResizablePanelGroup>
 			</div>
@@ -282,10 +282,10 @@ function BlockViewerMobile() {
 	return (
 		<div className="flex flex-col gap-2 lg:hidden">
 			<div className="flex items-center gap-2 px-2">
-				<div className="line-clamp-1 font-medium text-sm">
+				<div className="line-clamp-1 text-sm font-medium">
 					{item.description}
 				</div>
-				<div className="ml-auto shrink-0 font-mono text-muted-foreground text-xs">
+				<div className="text-muted-foreground ml-auto shrink-0 font-mono text-xs">
 					{item.name}
 				</div>
 			</div>
@@ -310,7 +310,7 @@ function BlockViewerCode() {
 	const language = file.language ?? file.path.split(".").pop() ?? "tsx";
 
 	return (
-		<div className="mr-[14px] flex overflow-hidden rounded-xl border bg-surface-secondary text-foreground group-data-[view=preview]/block-view-wrapper:hidden md:h-(--height)">
+		<div className="bg-surface-secondary text-foreground mr-[14px] flex overflow-hidden rounded-xl border group-data-[view=preview]/block-view-wrapper:hidden md:h-(--height)">
 			<div className="w-72">
 				<BlockViewerFileTree />
 			</div>
@@ -319,7 +319,7 @@ function BlockViewerCode() {
 				className="mx-0! mt-0 flex min-w-0 flex-1 flex-col rounded-xl border-none"
 			>
 				<figcaption
-					className="flex h-12 shrink-0 items-center gap-2 border-b px-4 py-2 text-foreground [&_svg]:size-4 [&_svg]:text-foreground [&_svg]:opacity-70"
+					className="text-foreground [&_svg]:text-foreground flex h-12 shrink-0 items-center gap-2 border-b px-4 py-2 [&_svg]:size-4 [&_svg]:opacity-70"
 					data-language={language}
 				>
 					{getIconForLanguageExtension(language)}
@@ -375,7 +375,7 @@ function Tree({ item, index }: { item: FileTree; index: number }) {
 				<SidebarMenuButton
 					isActive={item.path === activeFile}
 					onClick={() => item.path && setActiveFile(item.path)}
-					className="whitespace-nowrap rounded-none pl-(--index) hover:bg-muted-foreground/15 focus:bg-muted-foreground/15 focus-visible:bg-muted-foreground/15 active:bg-muted-foreground/15 data-[active=true]:bg-muted-foreground/15"
+					className="hover:bg-muted-foreground/15 focus:bg-muted-foreground/15 focus-visible:bg-muted-foreground/15 active:bg-muted-foreground/15 data-[active=true]:bg-muted-foreground/15 rounded-none pl-(--index) whitespace-nowrap"
 					data-index={index}
 					style={
 						{
@@ -400,7 +400,7 @@ function Tree({ item, index }: { item: FileTree; index: number }) {
 				<CollapsibleTrigger
 					render={
 						<SidebarMenuButton
-							className="whitespace-nowrap rounded-none pl-(--index) hover:bg-muted-foreground/15 focus:bg-muted-foreground/15 focus-visible:bg-muted-foreground/15 active:bg-muted-foreground/15 data-[active=true]:bg-muted-foreground/15"
+							className="hover:bg-muted-foreground/15 focus:bg-muted-foreground/15 focus-visible:bg-muted-foreground/15 active:bg-muted-foreground/15 data-[active=true]:bg-muted-foreground/15 rounded-none pl-(--index) whitespace-nowrap"
 							style={
 								{
 									"--index": `${index * (index === 1 ? 1 : 1.2)}rem`,

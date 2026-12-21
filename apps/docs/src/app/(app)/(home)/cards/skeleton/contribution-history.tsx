@@ -33,15 +33,15 @@ export function ContributionHistory() {
 			</CardContent>
 			<CardContent>
 				<div className="grid w-full grid-cols-1 gap-3 xl:grid-cols-2">
-					<div className="flex flex-col gap-2 rounded-xl bg-muted p-4">
-						<Skeleton className="h-3 w-20 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-5 w-28 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-3 w-24 rounded-md bg-muted-foreground/15" />
+					<div className="bg-muted flex flex-col gap-2 rounded-xl p-4">
+						<Skeleton className="bg-muted-foreground/15 h-3 w-20 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-5 w-28 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-3 w-24 rounded-md" />
 					</div>
-					<div className="hidden flex-col gap-2 rounded-xl bg-muted p-4 xl:flex">
-						<Skeleton className="h-3 w-24 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-5 w-32 rounded-md bg-muted-foreground/15" />
-						<Skeleton className="h-3 w-28 rounded-md bg-muted-foreground/15" />
+					<div className="bg-muted hidden flex-col gap-2 rounded-xl p-4 xl:flex">
+						<Skeleton className="bg-muted-foreground/15 h-3 w-24 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-5 w-32 rounded-md" />
+						<Skeleton className="bg-muted-foreground/15 h-3 w-28 rounded-md" />
 					</div>
 				</div>
 			</CardContent>

@@ -13,10 +13,10 @@ export default function ContextMenuSides() {
 		<div className="grid w-full max-w-sm grid-cols-2 gap-4">
 			<ContextMenu>
 				<ContextMenuTrigger className="flex aspect-video w-full max-w-xs items-center justify-center rounded-xl border border-dashed text-sm">
-					<span className="pointer-fine:inline-block hidden">
+					<span className="hidden pointer-fine:inline-block">
 						Right click (top)
 					</span>
-					<span className="pointer-coarse:inline-block hidden">
+					<span className="hidden pointer-coarse:inline-block">
 						Long press (top)
 					</span>
 				</ContextMenuTrigger>
@@ -30,10 +30,10 @@ export default function ContextMenuSides() {
 			</ContextMenu>
 			<ContextMenu>
 				<ContextMenuTrigger className="flex aspect-video w-full max-w-xs items-center justify-center rounded-xl border border-dashed text-sm">
-					<span className="pointer-fine:inline-block hidden">
+					<span className="hidden pointer-fine:inline-block">
 						Right click (right)
 					</span>
-					<span className="pointer-coarse:inline-block hidden">
+					<span className="hidden pointer-coarse:inline-block">
 						Long press (right)
 					</span>
 				</ContextMenuTrigger>
@@ -47,10 +47,10 @@ export default function ContextMenuSides() {
 			</ContextMenu>
 			<ContextMenu>
 				<ContextMenuTrigger className="flex aspect-video w-full max-w-xs items-center justify-center rounded-xl border border-dashed text-sm">
-					<span className="pointer-fine:inline-block hidden">
+					<span className="hidden pointer-fine:inline-block">
 						Right click (bottom)
 					</span>
-					<span className="pointer-coarse:inline-block hidden">
+					<span className="hidden pointer-coarse:inline-block">
 						Long press (bottom)
 					</span>
 				</ContextMenuTrigger>
@@ -64,10 +64,10 @@ export default function ContextMenuSides() {
 			</ContextMenu>
 			<ContextMenu>
 				<ContextMenuTrigger className="flex aspect-video w-full max-w-xs items-center justify-center rounded-xl border border-dashed text-sm">
-					<span className="pointer-fine:inline-block hidden">
+					<span className="hidden pointer-fine:inline-block">
 						Right click (left)
 					</span>
-					<span className="pointer-coarse:inline-block hidden">
+					<span className="hidden pointer-coarse:inline-block">
 						Long press (left)
 					</span>
 				</ContextMenuTrigger>

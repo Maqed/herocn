@@ -36,12 +36,12 @@ function ApiRefRow({ prop }: { prop: ApiProp }) {
 		<>
 			<TableCell>
 				<span>
-					<span className="font-medium font-mono text-xs">{prop.name}</span>
+					<span className="font-mono text-xs font-medium">{prop.name}</span>
 					{prop.required && <span className="text-destructive text-xs">*</span>}
 				</span>
 			</TableCell>
 			<TableCell>
-				<code className="whitespace-nowrap font-mono text-xs">{prop.type}</code>
+				<code className="font-mono text-xs whitespace-nowrap">{prop.type}</code>
 			</TableCell>
 			<TableCell>
 				<div className="flex items-center justify-between">
@@ -53,7 +53,7 @@ function ApiRefRow({ prop }: { prop: ApiProp }) {
 					{hasDetails && (
 						<ChevronDown
 							className={cn(
-								"h-3 w-3 shrink-0 text-muted-foreground transition-transform",
+								"text-muted-foreground h-3 w-3 shrink-0 transition-transform",
 								open && "rotate-180",
 							)}
 						/>
@@ -75,7 +75,7 @@ function ApiRefRow({ prop }: { prop: ApiProp }) {
 					render={(props) => (
 						<TableRow
 							{...props}
-							className="cursor-pointer focus-visible:bg-muted/70 focus-visible:outline-none"
+							className="focus-visible:bg-muted/70 cursor-pointer focus-visible:outline-none"
 						/>
 					)}
 				>
@@ -84,7 +84,7 @@ function ApiRefRow({ prop }: { prop: ApiProp }) {
 				<TableRow className={cn(!open && "border-0")}>
 					<TableCell colSpan={3} className={cn("p-0", !open && "border-0")}>
 						<CollapsibleContent>
-							<div className="px-4 py-3 text-muted-foreground text-xs">
+							<div className="text-muted-foreground px-4 py-3 text-xs">
 								{prop.description}
 							</div>
 						</CollapsibleContent>

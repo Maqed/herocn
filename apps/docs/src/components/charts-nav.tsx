@@ -53,7 +53,7 @@ export function ChartsNav({
 							key={link.href}
 							data-active={pathname === link.href}
 							className={cn(
-								"flex h-7 shrink-0 items-center justify-center px-4 text-center font-medium text-base text-muted-foreground transition-colors hover:text-primary data-[active=true]:text-primary",
+								"text-muted-foreground hover:text-primary data-[active=true]:text-primary flex h-7 shrink-0 items-center justify-center px-4 text-center text-base font-medium transition-colors",
 							)}
 						>
 							{link.name}

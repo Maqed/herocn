@@ -45,7 +45,7 @@ function BlocksNavLink({
 	return (
 		<Link
 			href={`/blocks/${category.slug}`}
-			className="flex h-7 items-center justify-center px-4 text-center font-medium text-base text-muted-foreground transition-colors hover:text-primary data-[active=true]:text-primary"
+			className="text-muted-foreground hover:text-primary data-[active=true]:text-primary flex h-7 items-center justify-center px-4 text-center text-base font-medium transition-colors"
 			data-active={isActive}
 		>
 			{category.name}

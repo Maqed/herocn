@@ -18,9 +18,9 @@ function InputGroup({
 			role="group"
 			data-variant={variant}
 			className={cn(
-				"group/input-group has-[[data-slot=input-group-control]:not([aria-invalid=true]):focus-visible]:focus-field-ring has-[[data-slot][aria-invalid=true]:not(:focus-visible)]:invalid-field-ring has-[[data-slot][aria-invalid=true]:focus-visible]:invalid-field-ring-focus relative flex h-9 w-full min-w-0 items-center rounded-xl bg-input outline-none transition-[background-color,box-shadow,opacity,filter] in-data-[slot=combobox-content]:focus-within:border-inherit in-data-[slot=combobox-content]:focus-within:ring-0 has-[>[data-align=block-end]]:h-auto has-[>[data-align=block-start]]:h-auto has-[>textarea]:h-auto has-[>[data-align=block-end]]:flex-col has-[>[data-align=block-start]]:flex-col data-[variant=secondary]:bg-default dark:brightness-100 has-[>[data-align=inline-start]]:[&>input]:ps-1.5 has-[>[data-align=inline-end]]:[&>input]:pe-1.5 has-[>[data-align=block-end]]:[&>input]:pt-3 has-[>[data-align=block-start]]:[&>input]:pb-3",
+				"group/input-group has-[[data-slot=input-group-control]:not([aria-invalid=true]):focus-visible]:focus-field-ring has-[[data-slot][aria-invalid=true]:not(:focus-visible)]:invalid-field-ring has-[[data-slot][aria-invalid=true]:focus-visible]:invalid-field-ring-focus bg-input data-[variant=secondary]:bg-default relative flex h-9 w-full min-w-0 items-center rounded-xl transition-[background-color,box-shadow,opacity,filter] outline-none in-data-[slot=combobox-content]:focus-within:border-inherit in-data-[slot=combobox-content]:focus-within:ring-0 has-[>[data-align=block-end]]:h-auto has-[>[data-align=block-end]]:flex-col has-[>[data-align=block-start]]:h-auto has-[>[data-align=block-start]]:flex-col has-[>textarea]:h-auto dark:brightness-100 has-[>[data-align=block-end]]:[&>input]:pt-3 has-[>[data-align=block-start]]:[&>input]:pb-3 has-[>[data-align=inline-end]]:[&>input]:pe-1.5 has-[>[data-align=inline-start]]:[&>input]:ps-1.5",
 				"has-[>[data-slot=input-group-control]:disabled]:cursor-not-allowed has-[>[data-slot=input-group-control]:disabled]:opacity-50",
-				"hover:not-focus-within:brightness-97 not-dark:data-[variant=secondary]:brightness-100 hover:not-focus-within:data-[variant=secondary]:bg-default not-dark:hover:not-focus-within:data-[variant=secondary]:brightness-96 dark:hover:not-focus-within:brightness-110 dark:hover:not-focus-within:data-[variant=secondary]:bg-default",
+				"hover:not-focus-within:data-[variant=secondary]:bg-default dark:hover:not-focus-within:data-[variant=secondary]:bg-default hover:not-focus-within:brightness-97 not-dark:data-[variant=secondary]:brightness-100 not-dark:hover:not-focus-within:data-[variant=secondary]:brightness-96 dark:hover:not-focus-within:brightness-110",
 				className,
 			)}
 			{...props}
@@ -29,7 +29,7 @@ function InputGroup({
 }
 
 const inputGroupAddonVariants = cva(
-	"flex h-auto cursor-text select-none items-center justify-center gap-2 py-2 font-medium text-muted-foreground text-sm peer-disabled:cursor-not-allowed **:data-[slot=spinner]:size-4 **:data-[slot=kbd]:rounded-4xl **:data-[slot=kbd]:bg-muted-foreground/10 **:data-[slot=kbd]:px-1.5 group-data-[disabled=true]/input-group:opacity-50 [&>svg:not([class*='size-'])]:size-4",
+	"text-muted-foreground **:data-[slot=kbd]:bg-muted-foreground/10 flex h-auto cursor-text items-center justify-center gap-2 py-2 text-sm font-medium select-none group-data-[disabled=true]/input-group:opacity-50 peer-disabled:cursor-not-allowed **:data-[slot=kbd]:rounded-4xl **:data-[slot=kbd]:px-1.5 **:data-[slot=spinner]:size-4 [&>svg:not([class*='size-'])]:size-4",
 	{
 		variants: {
 			align: {
@@ -113,7 +113,7 @@ function InputGroupText({ className, ...props }: React.ComponentProps<"span">) {
 	return (
 		<span
 			className={cn(
-				"flex items-center gap-2 text-muted-foreground text-sm [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none",
+				"text-muted-foreground flex items-center gap-2 text-sm [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4",
 				className,
 			)}
 			{...props}

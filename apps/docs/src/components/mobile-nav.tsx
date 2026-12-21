@@ -32,7 +32,7 @@ export function MobileNav({
 					<Button
 						variant="ghost"
 						className={cn(
-							"extend-touch-target h-8 touch-manipulation items-center justify-start gap-2 p-0 aria-expanded:bg-transparent aria-expanded:text-foreground",
+							"extend-touch-target aria-expanded:text-foreground h-8 touch-manipulation items-center justify-start gap-2 p-0 aria-expanded:bg-transparent",
 							className,
 						)}
 					>
@@ -40,27 +40,27 @@ export function MobileNav({
 							<div className="relative size-4">
 								<span
 									className={cn(
-										"absolute left-0 block h-0.5 w-4 bg-foreground transition-[top,transform] duration-100",
+										"bg-foreground absolute left-0 block h-0.5 w-4 transition-[top,transform] duration-100",
 										open ? "top-[0.4rem] -rotate-45" : "top-1",
 									)}
 								/>
 								<span
 									className={cn(
-										"absolute left-0 block h-0.5 w-4 bg-foreground transition-[top,transform] duration-100",
+										"bg-foreground absolute left-0 block h-0.5 w-4 transition-[top,transform] duration-100",
 										open ? "top-[0.4rem] rotate-45" : "top-2.5",
 									)}
 								/>
 							</div>
 							<span className="sr-only">Toggle Menu</span>
 						</div>
-						<span className="flex h-8 items-center font-medium text-lg leading-none">
+						<span className="flex h-8 items-center text-lg leading-none font-medium">
 							Menu
 						</span>
 					</Button>
 				}
 			/>
 			<PopoverContent
-				className="no-scrollbar h-(--available-height) w-(--available-width) overflow-y-auto rounded-none border-none bg-background/90 p-0 shadow-none backdrop-blur duration-100 data-open:animate-none!"
+				className="no-scrollbar bg-background/90 h-(--available-height) w-(--available-width) overflow-y-auto rounded-none border-none p-0 shadow-none backdrop-blur duration-100 data-open:animate-none!"
 				align="start"
 				side="bottom"
 				alignOffset={-16}
@@ -68,7 +68,7 @@ export function MobileNav({
 			>
 				<div className="flex flex-col gap-12 overflow-auto px-6 py-6">
 					<div className="flex flex-col gap-4">
-						<div className="font-medium text-muted-foreground text-sm">
+						<div className="text-muted-foreground text-sm font-medium">
 							Menu
 						</div>
 						<div className="flex flex-col gap-3">
@@ -96,7 +96,7 @@ export function MobileNav({
 										key={`${group.$id}-mobile-link`}
 										className="flex flex-col gap-4"
 									>
-										<div className="font-medium text-muted-foreground text-sm">
+										<div className="text-muted-foreground text-sm font-medium">
 											{group.name}
 										</div>
 										<div className="flex flex-col gap-3">
@@ -146,7 +146,7 @@ function MobileLink({
 				target="_blank"
 				rel="noopener noreferrer"
 				className={cn(
-					"flex items-center gap-2 font-medium text-2xl",
+					"flex items-center gap-2 text-2xl font-medium",
 					className,
 				)}
 			>
@@ -161,7 +161,7 @@ function MobileLink({
 				router.push(href.toString());
 				onOpenChange?.(false);
 			}}
-			className={cn("flex items-center gap-2 font-medium text-2xl", className)}
+			className={cn("flex items-center gap-2 text-2xl font-medium", className)}
 			{...props}
 		>
 			{children}

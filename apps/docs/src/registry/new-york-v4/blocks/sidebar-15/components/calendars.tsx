@@ -37,7 +37,7 @@ export function Calendars({
 							className="group/collapsible"
 						>
 							<SidebarGroupLabel
-								className="group/label h-auto w-full rounded-none p-4 text-sidebar-foreground text-sm hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
+								className="group/label text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-auto w-full rounded-none p-4 text-sm"
 								render={<CollapsibleTrigger />}
 							>
 								{calendar.name}{" "}
@@ -51,7 +51,7 @@ export function Calendars({
 												<SidebarMenuButton>
 													<div
 														data-active={index < 2}
-														className="group/calendar-item flex aspect-square size-4 shrink-0 items-center justify-center rounded-xs border border-sidebar-border text-sidebar-primary-foreground data-[active=true]:border-sidebar-primary data-[active=true]:bg-sidebar-primary"
+														className="group/calendar-item border-sidebar-border text-sidebar-primary-foreground data-[active=true]:border-sidebar-primary data-[active=true]:bg-sidebar-primary flex aspect-square size-4 shrink-0 items-center justify-center rounded-xs border"
 													>
 														<CheckIcon className="hidden size-3 group-data-[active=true]/calendar-item:block" />
 													</div>

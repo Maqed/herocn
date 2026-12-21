@@ -21,7 +21,7 @@ export default function MarkerLinkButton() {
 				render={
 					<button
 						type="button"
-						className="transition-colors hover:text-foreground"
+						className="hover:text-foreground transition-colors"
 						onClick={() =>
 							toast.add({ title: "You clicked the revert button" })
 						}

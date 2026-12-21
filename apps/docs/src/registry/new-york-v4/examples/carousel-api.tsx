@@ -38,7 +38,7 @@ export default function CarouselApiExample() {
 						<CarouselItem key={index}>
 							<Card>
 								<CardContent className="flex aspect-square items-center justify-center p-6">
-									<span className="font-semibold text-4xl">{index + 1}</span>
+									<span className="text-4xl font-semibold">{index + 1}</span>
 								</CardContent>
 							</Card>
 						</CarouselItem>
@@ -47,7 +47,7 @@ export default function CarouselApiExample() {
 				<CarouselPrevious />
 				<CarouselNext />
 			</Carousel>
-			<div className="py-2 text-center text-muted-foreground text-sm">
+			<div className="text-muted-foreground py-2 text-center text-sm">
 				Slide {current} of {count}
 			</div>
 		</div>

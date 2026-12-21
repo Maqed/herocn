@@ -10,7 +10,7 @@ function Kbd({
 			data-slot="kbd"
 			data-variant={variant}
 			className={cn(
-				"pointer-events-none inline-flex h-6 w-fit min-w-5.5 select-none items-center justify-center gap-1 space-x-0.5 whitespace-nowrap rounded-lg bg-default in-data-[slot=input-group]:bg-input px-2 text-center font-medium font-sans text-muted-foreground text-xs data-[variant=light]:bg-transparent [&_svg:not([class*='size-'])]:size-3",
+				"bg-default in-data-[slot=input-group]:bg-input text-muted-foreground pointer-events-none inline-flex h-6 w-fit min-w-5.5 items-center justify-center gap-1 space-x-0.5 rounded-lg px-2 text-center font-sans text-xs font-medium whitespace-nowrap select-none data-[variant=light]:bg-transparent [&_svg:not([class*='size-'])]:size-3",
 				className,
 			)}
 			{...props}

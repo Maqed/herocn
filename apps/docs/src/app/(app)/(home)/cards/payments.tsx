@@ -86,7 +86,7 @@ export function Payments() {
 								</ItemDescription>
 							</ItemContent>
 							<ArrowRightIcon
-								className="size-4 shrink-0 text-muted-foreground"
+								className="text-muted-foreground size-4 shrink-0"
 								strokeWidth={2}
 							/>
 						</Item>
@@ -103,7 +103,7 @@ export function Payments() {
 								</ItemDescription>
 							</ItemContent>
 							<ArrowRightIcon
-								className="size-4 shrink-0 text-muted-foreground"
+								className="text-muted-foreground size-4 shrink-0"
 								strokeWidth={2}
 							/>
 						</Item>
@@ -120,7 +120,7 @@ export function Payments() {
 								</ItemDescription>
 							</ItemContent>
 							<ArrowRightIcon
-								className="size-4 shrink-0 text-muted-foreground"
+								className="text-muted-foreground size-4 shrink-0"
 								strokeWidth={2}
 							/>
 						</Item>

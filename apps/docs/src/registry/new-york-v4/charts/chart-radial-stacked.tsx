@@ -58,14 +58,14 @@ export function ChartRadialStacked() {
 							fill="var(--color-mobile)"
 							stackId="a"
 							cornerRadius={5}
-							className="stroke-2 stroke-transparent"
+							className="stroke-transparent stroke-2"
 						/>
 						<RadialBar
 							dataKey="desktop"
 							stackId="a"
 							cornerRadius={5}
 							fill="var(--color-desktop)"
-							className="stroke-2 stroke-transparent"
+							className="stroke-transparent stroke-2"
 						/>
 						<ChartTooltip
 							cursor={false}
@@ -80,7 +80,7 @@ export function ChartRadialStacked() {
 												<tspan
 													x={viewBox.cx}
 													y={(viewBox.cy || 0) - 16}
-													className="fill-foreground font-bold text-2xl"
+													className="fill-foreground text-2xl font-bold"
 												>
 													{totalVisitors.toLocaleString()}
 												</tspan>
@@ -101,7 +101,7 @@ export function ChartRadialStacked() {
 				</ChartContainer>
 			</CardContent>
 			<CardFooter className="flex-col gap-2 text-sm">
-				<div className="flex items-center gap-2 font-medium leading-none">
+				<div className="flex items-center gap-2 leading-none font-medium">
 					Trending up by 5.2% this month <TrendingUp className="h-4 w-4" />
 				</div>
 				<div className="text-muted-foreground leading-none">

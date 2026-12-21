@@ -1,4 +1,5 @@
 ---
+
 name: herocn-design
 description: Design rules for building UIs with herocn primitives (the shadcn-based component registry with the HeroUI design system). Use whenever you write, edit or review React code that uses herocn components such as Card, Surface, Accordion, Dialog, Sheet, Drawer, Popover, DropdownMenu, ContextMenu, Input, Textarea, Select, Combobox, Checkbox, RadioGroup or InputGroup, especially forms, settings pages, login cards, modals, menus and filters, and design reviews of herocn UI, even if the user doesn't mention design or variants.
 ---
@@ -43,16 +44,16 @@ below). Skip layout wrappers such as `<form>`, `<div>`, `Field` (unless a
 
 Use `variant="secondary"` when the nearest container is:
 
-| Container | Condition |
-| --- | --- |
-| `Card` | default variant (no `variant` prop, or `variant="default"`) |
-| `Surface` | default variant |
-| `Accordion` | `variant="surface"` |
-| `PopoverContent`, `DialogContent`, `AlertDialogContent`, `SheetContent`, `DrawerContent`, `HoverCardContent` | always |
-| `ComboboxContent` | always (a `ComboboxInput` used as the popup's search box) |
-| `Table` | default (`"primary"`) variant, for controls in body cells (`TableCell`), such as row-selection checkboxes |
-| `ButtonGroup` | always; the control sits beside buttons and should match their filled look |
-| Choice card: a `FieldLabel` wrapping a `Field` | always; the label turns into a bordered, selectable card |
+| Container                                                                                                    | Condition                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| `Card`                                                                                                       | default variant (no `variant` prop, or `variant="default"`)                                               |
+| `Surface`                                                                                                    | default variant                                                                                           |
+| `Accordion`                                                                                                  | `variant="surface"`                                                                                       |
+| `PopoverContent`, `DialogContent`, `AlertDialogContent`, `SheetContent`, `DrawerContent`, `HoverCardContent` | always                                                                                                    |
+| `ComboboxContent`                                                                                            | always (a `ComboboxInput` used as the popup's search box)                                                 |
+| `Table`                                                                                                      | default (`"primary"`) variant, for controls in body cells (`TableCell`), such as row-selection checkboxes |
+| `ButtonGroup`                                                                                                | always; the control sits beside buttons and should match their filled look                                |
+| Choice card: a `FieldLabel` wrapping a `Field`                                                               | always; the label turns into a bordered, selectable card                                                  |
 
 Keep the default variant (don't pass `variant`) when the nearest container is:
 
@@ -72,18 +73,18 @@ JSX sits inside a `Card`.
 
 ### Which components and where the prop goes
 
-| Component | Put `variant="secondary"` on |
-| --- | --- |
-| `Input` | `Input` |
-| `Textarea` | `Textarea` |
-| `InputGroup` | `InputGroup` (not `InputGroupInput`) |
-| `InputOTP` | `InputOTP` |
-| `NativeSelect` | `NativeSelect` |
-| `Select` | the `Select` root; it passes the variant to `SelectTrigger` |
-| `Combobox` | the `Combobox` root; when the search box lives inside `ComboboxContent` (a button-triggered popup), put it on that `ComboboxInput` |
-| `Checkbox` | each `Checkbox` |
-| `RadioGroup` | `RadioGroup` (not each `RadioGroupItem`) |
-| `QuestionnaireChoice`, `QuestionnaireInput` | each one |
+| Component                                   | Put `variant="secondary"` on                                                                                                       |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `Input`                                     | `Input`                                                                                                                            |
+| `Textarea`                                  | `Textarea`                                                                                                                         |
+| `InputGroup`                                | `InputGroup` (not `InputGroupInput`)                                                                                               |
+| `InputOTP`                                  | `InputOTP`                                                                                                                         |
+| `NativeSelect`                              | `NativeSelect`                                                                                                                     |
+| `Select`                                    | the `Select` root; it passes the variant to `SelectTrigger`                                                                        |
+| `Combobox`                                  | the `Combobox` root; when the search box lives inside `ComboboxContent` (a button-triggered popup), put it on that `ComboboxInput` |
+| `Checkbox`                                  | each `Checkbox`                                                                                                                    |
+| `RadioGroup`                                | `RadioGroup` (not each `RadioGroupItem`)                                                                                           |
+| `QuestionnaireChoice`, `QuestionnaireInput` | each one                                                                                                                           |
 
 ### Inputs in menus
 
@@ -104,14 +105,16 @@ them, with one exception:
 ```tsx
 <DropdownMenuFilterProvider>
   <DropdownMenu>
-    <DropdownMenuTrigger render={<Button variant="tertiary" />}>Columns</DropdownMenuTrigger>
+    <DropdownMenuTrigger render={<Button variant="tertiary" />}>
+      Columns
+    </DropdownMenuTrigger>
     <DropdownMenuContent>
       <DropdownMenuInput aria-label="Filter columns" placeholder="Search…" />
       <DropdownMenuEmpty>No columns found.</DropdownMenuEmpty>
       <DropdownMenuList>{/* DropdownMenuCheckboxItem … */}</DropdownMenuList>
     </DropdownMenuContent>
   </DropdownMenu>
-</DropdownMenuFilterProvider>
+</DropdownMenuFilterProvider>;
 ```
 
 ### Not this rule
@@ -142,7 +145,7 @@ Login card: the nearest container is a default `Card`.
       </div>
     </form>
   </CardContent>
-</Card>
+</Card>;
 ```
 
 Edit dialog: the nearest container is `DialogContent`.
@@ -160,7 +163,7 @@ Edit dialog: the nearest container is `DialogContent`.
     <SelectContent>{/* items */}</SelectContent>
   </Select>
   <Textarea variant="secondary" placeholder="Description" />
-</DialogContent>
+</DialogContent>;
 ```
 
 Nearest container wins:

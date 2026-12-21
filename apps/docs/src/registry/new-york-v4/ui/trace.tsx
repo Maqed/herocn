@@ -12,7 +12,7 @@ function Trace({ className, ...props }: React.ComponentProps<"div">) {
 		<div
 			data-slot="trace"
 			className={cn(
-				"*:has-[>[data-slot=trace-line]]:focus-visible:focus-ring flex w-full min-w-0 flex-col gap-2 *:has-[>[data-slot=trace-line]]:-mx-1 *:has-[>[data-slot=trace-line]]:flex *:has-[>[data-slot=trace-line]]:w-fit *:has-[>[data-slot=trace-line]]:min-w-0 *:has-[>[data-slot=trace-line]]:max-w-full *:has-[>[data-slot=trace-line]]:rounded-lg *:has-[>[data-slot=trace-line]]:px-1 *:has-[>[data-slot=trace-line]]:py-0.5 *:has-[>[data-slot=trace-line]]:text-start *:has-[>[data-slot=trace-line]]:outline-none",
+				"*:has-[>[data-slot=trace-line]]:focus-visible:focus-ring flex w-full min-w-0 flex-col gap-2 *:has-[>[data-slot=trace-line]]:-mx-1 *:has-[>[data-slot=trace-line]]:flex *:has-[>[data-slot=trace-line]]:w-fit *:has-[>[data-slot=trace-line]]:max-w-full *:has-[>[data-slot=trace-line]]:min-w-0 *:has-[>[data-slot=trace-line]]:rounded-lg *:has-[>[data-slot=trace-line]]:px-1 *:has-[>[data-slot=trace-line]]:py-0.5 *:has-[>[data-slot=trace-line]]:text-start *:has-[>[data-slot=trace-line]]:outline-none",
 				className,
 			)}
 			{...props}
@@ -32,7 +32,7 @@ function TraceLine({
 			data-slot="trace-line"
 			data-status={status}
 			className={cn(
-				"data-[status=running]:*:data-[slot=trace-title]:shimmer in-[a,button]:m-0 -mx-1 flex w-fit min-w-0 max-w-full in-[a,button]:cursor-pointer items-center gap-2 rounded-md in-[a,button]:p-0 px-1 py-0.5 in-[a:hover,button:hover]:text-foreground text-muted-foreground text-sm transition-colors data-[status=error]:in-[a:hover,button:hover]:text-destructive data-[status=error]:text-destructive data-[status=pending]:opacity-60",
+				"data-[status=running]:*:data-[slot=trace-title]:shimmer in-[a:hover,button:hover]:text-foreground text-muted-foreground data-[status=error]:in-[a:hover,button:hover]:text-destructive data-[status=error]:text-destructive -mx-1 flex w-fit max-w-full min-w-0 items-center gap-2 rounded-md px-1 py-0.5 text-sm transition-colors in-[a,button]:m-0 in-[a,button]:cursor-pointer in-[a,button]:p-0 data-[status=pending]:opacity-60",
 				className,
 			)}
 			{...props}
@@ -46,7 +46,7 @@ function TraceIcon({ className, ...props }: React.ComponentProps<"span">) {
 			data-slot="trace-icon"
 			aria-hidden="true"
 			className={cn(
-				"flex size-4 shrink-0 items-center justify-center [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [[data-slot=trace-title]~&]:-ms-1",
+				"flex size-4 shrink-0 items-center justify-center [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [[data-slot=trace-title]~&]:-ms-1",
 				className,
 			)}
 			{...props}
@@ -72,7 +72,7 @@ function TraceDescription({
 		<span
 			data-slot="trace-description"
 			className={cn(
-				"shrink-0 text-muted-foreground/70 tabular-nums",
+				"text-muted-foreground/70 shrink-0 tabular-nums",
 				className,
 			)}
 			{...props}
@@ -111,7 +111,7 @@ function TraceCollapsibleTrigger({
 		<CollapsibleTrigger
 			data-slot="trace-collapsible-trigger"
 			className={cn(
-				"group/trace-collapsible-trigger focus-visible:focus-ring -mx-1 flex w-fit min-w-0 max-w-full cursor-pointer items-center gap-1 rounded-lg px-1 py-0.5 text-start text-muted-foreground outline-none transition-colors hover:text-foreground has-data-[status=error]:text-destructive",
+				"group/trace-collapsible-trigger focus-visible:focus-ring text-muted-foreground hover:text-foreground has-data-[status=error]:text-destructive -mx-1 flex w-fit max-w-full min-w-0 cursor-pointer items-center gap-1 rounded-lg px-1 py-0.5 text-start transition-colors outline-none",
 				className,
 			)}
 			{...props}
@@ -138,7 +138,7 @@ function TraceCollapsibleContent({
 			<div
 				data-slot="trace-collapsible-content-inner"
 				className={cn(
-					"wrap-break-word ms-[calc(--spacing(2)-1px)] mt-2 mb-2 min-w-0 border-s ps-4 pe-2 text-muted-foreground leading-relaxed",
+					"text-muted-foreground ms-[calc(--spacing(2)-1px)] mt-2 mb-2 min-w-0 border-s ps-4 pe-2 leading-relaxed wrap-break-word",
 					className,
 				)}
 			>

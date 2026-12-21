@@ -39,7 +39,7 @@ export default function SeparatorRtl() {
 	return (
 		<div className="flex max-w-sm flex-col gap-4 text-sm" dir={dir}>
 			<div className="flex flex-col gap-1.5">
-				<div className="font-medium leading-none">{t.title}</div>
+				<div className="leading-none font-medium">{t.title}</div>
 				<div className="text-muted-foreground">{t.subtitle}</div>
 			</div>
 			<Separator />

@@ -21,7 +21,7 @@ function Slider({
 	return (
 		<SliderPrimitive.Root
 			className={cn(
-				"data-[orientation=vertical]:h-full data-[orientation=horizontal]:w-full",
+				"data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full",
 				className,
 			)}
 			data-slot="slider"
@@ -33,21 +33,21 @@ function Slider({
 			thumbCollisionBehavior="swap"
 			{...props}
 		>
-			<SliderPrimitive.Control className="relative flex w-full touch-none select-none items-center data-[orientation=vertical]:h-full data-[orientation=vertical]:min-h-40 data-[orientation=vertical]:w-auto data-dragging:cursor-grabbing data-[orientation=vertical]:flex-col data-disabled:opacity-50">
+			<SliderPrimitive.Control className="relative flex w-full touch-none items-center select-none data-disabled:opacity-50 data-dragging:cursor-grabbing data-[orientation=vertical]:h-full data-[orientation=vertical]:min-h-40 data-[orientation=vertical]:w-auto data-[orientation=vertical]:flex-col">
 				<SliderPrimitive.Track
 					data-slot="slider-track"
-					className="relative grow select-none overflow-hidden rounded-xl bg-muted data-[orientation=horizontal]:h-5 data-[orientation=vertical]:h-full data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-4.5"
+					className="bg-muted relative grow overflow-hidden rounded-xl select-none data-[orientation=horizontal]:h-5 data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-4.5"
 				>
 					<SliderPrimitive.Indicator
 						data-slot="slider-range"
-						className="select-none bg-primary data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full"
+						className="bg-primary select-none data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full"
 					/>
 				</SliderPrimitive.Track>
 				{Array.from({ length: _values.length }, (_, index) => (
 					<SliderPrimitive.Thumb
 						data-slot="slider-thumb"
 						key={index}
-						className="group/slider-thumb has-focus-visible:focus-ring flex shrink-0 cursor-grab select-none items-center justify-center rounded-xl bg-primary shadow-(--field-shadow) transition-[color,background-color,box-shadow] data-disabled:pointer-events-none data-[orientation=horizontal]:h-5.25 data-[orientation=vertical]:h-6.5 data-[orientation=horizontal]:w-7 data-[orientation=vertical]:w-4.5 data-disabled:cursor-default data-dragging:cursor-grabbing"
+						className="group/slider-thumb has-focus-visible:focus-ring bg-primary flex shrink-0 cursor-grab items-center justify-center rounded-xl shadow-(--field-shadow) transition-[color,background-color,box-shadow] select-none data-disabled:pointer-events-none data-disabled:cursor-default data-dragging:cursor-grabbing data-[orientation=horizontal]:h-5.25 data-[orientation=horizontal]:w-7 data-[orientation=vertical]:h-6.5 data-[orientation=vertical]:w-4.5"
 					>
 						<div
 							className={cn(

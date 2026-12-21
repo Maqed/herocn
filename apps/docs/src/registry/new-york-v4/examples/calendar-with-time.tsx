@@ -27,7 +27,7 @@ export default function CalendarWithTime() {
 					className="p-0"
 				/>
 			</CardContent>
-			<CardFooter className="border-t bg-card">
+			<CardFooter className="bg-card border-t">
 				<FieldGroup>
 					<Field>
 						<FieldLabel htmlFor="time-from">Start Time</FieldLabel>

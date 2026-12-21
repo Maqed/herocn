@@ -72,7 +72,7 @@ export function CommandMenuIndexSearch({
 	if (searchQuery.error) {
 		return (
 			<CommandGroup heading="Search Results">
-				<div className="px-3 py-2 text-muted-foreground text-sm">
+				<div className="text-muted-foreground px-3 py-2 text-sm">
 					Search index unavailable.
 				</div>
 			</CommandGroup>

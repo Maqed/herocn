@@ -45,7 +45,7 @@ const data = {
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 	return (
 		<Sidebar {...props}>
-			<SidebarHeader className="h-16 border-sidebar-border border-b">
+			<SidebarHeader className="border-sidebar-border h-16 border-b">
 				<NavUser user={data.user} />
 			</SidebarHeader>
 			<SidebarContent className="gap-0">

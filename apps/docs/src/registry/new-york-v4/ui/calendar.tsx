@@ -34,7 +34,7 @@ function Calendar({
 		<DayPicker
 			showOutsideDays={showOutsideDays}
 			className={cn(
-				"group/calendar bg-background in-data-[slot=card-content]:bg-transparent in-data-[slot=popover-content]:bg-transparent p-3 [--cell-radius:var(--radius-4xl)] [--cell-size:--spacing(9)]",
+				"group/calendar bg-background p-3 [--cell-radius:var(--radius-4xl)] [--cell-size:--spacing(9)] in-data-[slot=card-content]:bg-transparent in-data-[slot=popover-content]:bg-transparent",
 				String.raw`rtl:**:[.rdp-button\_next>svg]:rotate-180`,
 				String.raw`rtl:**:[.rdp-button\_previous>svg]:rotate-180`,
 				className,
@@ -59,12 +59,12 @@ function Calendar({
 				),
 				button_previous: cn(
 					buttonVariants({ variant: buttonVariant }),
-					"size-(--cell-size) select-none p-0 text-primary-soft-foreground hover:text-primary-soft-foreground active:text-primary-soft-foreground aria-disabled:opacity-50",
+					"text-primary-soft-foreground hover:text-primary-soft-foreground active:text-primary-soft-foreground size-(--cell-size) p-0 select-none aria-disabled:opacity-50",
 					defaultClassNames.button_previous,
 				),
 				button_next: cn(
 					buttonVariants({ variant: buttonVariant }),
-					"size-(--cell-size) select-none p-0 text-primary-soft-foreground hover:text-primary-soft-foreground active:text-primary-soft-foreground aria-disabled:opacity-50",
+					"text-primary-soft-foreground hover:text-primary-soft-foreground active:text-primary-soft-foreground size-(--cell-size) p-0 select-none aria-disabled:opacity-50",
 					defaultClassNames.button_next,
 				),
 				month_caption: cn(
@@ -72,7 +72,7 @@ function Calendar({
 					defaultClassNames.month_caption,
 				),
 				dropdowns: cn(
-					"flex h-(--cell-size) w-full items-center justify-center gap-1.5 font-medium text-sm",
+					"flex h-(--cell-size) w-full items-center justify-center gap-1.5 text-sm font-medium",
 					defaultClassNames.dropdowns,
 				),
 				dropdown_root: cn(
@@ -80,19 +80,19 @@ function Calendar({
 					defaultClassNames.dropdown_root,
 				),
 				dropdown: cn(
-					"absolute inset-0 bg-popover opacity-0",
+					"bg-popover absolute inset-0 opacity-0",
 					defaultClassNames.dropdown,
 				),
 				caption_label: cn(
-					"select-none font-medium",
+					"font-medium select-none",
 					captionLayout === "label"
 						? "text-sm"
-						: "flex items-center gap-1 rounded-(--cell-radius) text-sm [&>svg]:size-3.5 [&>svg]:text-muted-foreground",
+						: "[&>svg]:text-muted-foreground flex items-center gap-1 rounded-(--cell-radius) text-sm [&>svg]:size-3.5",
 					defaultClassNames.caption_label,
 				),
 				weekdays: cn("flex", defaultClassNames.weekdays),
 				weekday: cn(
-					"flex-1 select-none rounded-(--cell-radius) font-medium text-[0.8rem] text-muted-foreground",
+					"text-muted-foreground flex-1 rounded-(--cell-radius) text-[0.8rem] font-medium select-none",
 					defaultClassNames.weekday,
 				),
 				week: cn("mt-2 flex w-full", defaultClassNames.week),
@@ -101,11 +101,11 @@ function Calendar({
 					defaultClassNames.week_number_header,
 				),
 				week_number: cn(
-					"select-none text-[0.8rem] text-muted-foreground",
+					"text-muted-foreground text-[0.8rem] select-none",
 					defaultClassNames.week_number,
 				),
 				day: cn(
-					"group/day relative aspect-square h-full w-full select-none rounded-(--cell-radius) p-0 text-center",
+					"group/day relative aspect-square h-full w-full rounded-(--cell-radius) p-0 text-center select-none",
 					"[&:last-child.rdp-range-middle_button]:rounded-e-lg",
 					props.showWeekNumber
 						? "[&:nth-child(2).rdp-range-middle_button]:rounded-s-lg"
@@ -113,7 +113,7 @@ function Calendar({
 					defaultClassNames.day,
 				),
 				range_start: cn(
-					"relative isolate z-0 rounded-s-(--cell-radius) bg-primary-soft after:absolute after:inset-y-0 after:end-0 after:w-4 after:bg-primary-soft",
+					"bg-primary-soft after:bg-primary-soft relative isolate z-0 rounded-s-(--cell-radius) after:absolute after:inset-y-0 after:end-0 after:w-4",
 					defaultClassNames.range_start,
 				),
 				range_middle: cn(
@@ -121,11 +121,11 @@ function Calendar({
 					defaultClassNames.range_middle,
 				),
 				range_end: cn(
-					"relative isolate z-0 rounded-e-(--cell-radius) bg-primary-soft after:absolute after:inset-y-0 after:start-0 after:w-4 after:bg-primary-soft",
+					"bg-primary-soft after:bg-primary-soft relative isolate z-0 rounded-e-(--cell-radius) after:absolute after:inset-y-0 after:start-0 after:w-4",
 					defaultClassNames.range_end,
 				),
 				today: cn(
-					"rounded-(--cell-radius) bg-primary-soft text-primary-soft-foreground",
+					"bg-primary-soft text-primary-soft-foreground rounded-(--cell-radius)",
 					defaultClassNames.today,
 				),
 				outside: cn(
@@ -222,7 +222,7 @@ function CalendarDayButton({
 			data-range-end={modifiers.range_end}
 			data-range-middle={modifiers.range_middle}
 			className={cn(
-				"relative isolate z-10 flex aspect-square size-auto w-full min-w-(--cell-size) flex-col gap-1 border-0 font-medium leading-none data-[today=true]:data-[range-middle=true]:rounded-(--cell-size) data-[today=true]:data-[range-middle=true]:bg-primary-soft data-[today=true]:data-[range-middle=true]:text-primary-soft-foreground data-[range-end=true]:rounded-(--cell-radius) data-[range-middle=true]:rounded-none data-[range-start=true]:rounded-(--cell-radius) data-[range-start=true]:rounded-s-(--cell-radius) data-[range-end=true]:rounded-e-(--cell-radius) data-[range-end=true]:bg-primary data-[range-middle=true]:bg-primary-soft data-[range-start=true]:bg-primary data-[selected-single=true]:bg-primary data-[range-end=true]:text-primary-foreground data-[range-middle=true]:text-foreground data-[range-start=true]:text-primary-foreground data-[selected-single=true]:text-primary-foreground data-[range-middle=true]:hover:bg-primary-soft! hover:data-[selected=true]:bg-primary hover:data-[selected=true]:text-primary-foreground hover:data-[today=true]:not-data-selected:text-primary group-data-[focused=true]/day:relative group-data-[focused=true]/day:z-10 [&>span]:text-xs [&>span]:opacity-70",
+				"data-[today=true]:data-[range-middle=true]:bg-primary-soft data-[today=true]:data-[range-middle=true]:text-primary-soft-foreground data-[range-end=true]:bg-primary data-[range-middle=true]:bg-primary-soft data-[range-start=true]:bg-primary data-[selected-single=true]:bg-primary data-[range-end=true]:text-primary-foreground data-[range-middle=true]:text-foreground data-[range-start=true]:text-primary-foreground data-[selected-single=true]:text-primary-foreground data-[range-middle=true]:hover:bg-primary-soft! hover:data-[selected=true]:bg-primary hover:data-[selected=true]:text-primary-foreground hover:data-[today=true]:not-data-selected:text-primary relative isolate z-10 flex aspect-square size-auto w-full min-w-(--cell-size) flex-col gap-1 border-0 leading-none font-medium group-data-[focused=true]/day:relative group-data-[focused=true]/day:z-10 data-[range-end=true]:rounded-(--cell-radius) data-[range-end=true]:rounded-e-(--cell-radius) data-[range-middle=true]:rounded-none data-[range-start=true]:rounded-(--cell-radius) data-[range-start=true]:rounded-s-(--cell-radius) data-[today=true]:data-[range-middle=true]:rounded-(--cell-size) [&>span]:text-xs [&>span]:opacity-70",
 				defaultClassNames.day,
 				className,
 			)}

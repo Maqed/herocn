@@ -40,7 +40,7 @@ function SelectValue({ className, ...props }: SelectPrimitive.Value.Props) {
 	return (
 		<SelectPrimitive.Value
 			data-slot="select-value"
-			className={cn("flex flex-1 flex-wrap text-wrap text-start", className)}
+			className={cn("flex flex-1 flex-wrap text-start text-wrap", className)}
 			{...props}
 		/>
 	);
@@ -56,9 +56,9 @@ function SelectTrigger({
 		<SelectPrimitive.Trigger
 			data-slot="select-trigger"
 			className={cn(
-				"focus-visible:focus-ring aria-invalid:invalid-field-ring aria-invalid:focus-visible:invalid-field-ring-focus group/button relative isolate inline-flex min-h-9 w-fit shrink-0 origin-center cursor-pointer select-none items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-surface px-3 py-2 font-medium text-foreground text-sm shadow-xs outline-none brightness-100 transition-all hover:not-data-popup-open:brightness-96 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 has-data-[icon=inline-start]:ps-3 has-data-[icon=inline-end]:pe-3 aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed aria-disabled:opacity-70 dark:hover:not-data-popup-open:brightness-110 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+				"focus-visible:focus-ring aria-invalid:invalid-field-ring aria-invalid:focus-visible:invalid-field-ring-focus group/button bg-surface text-foreground relative isolate inline-flex min-h-9 w-fit shrink-0 origin-center cursor-pointer items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-medium whitespace-nowrap shadow-xs brightness-100 transition-all outline-none select-none hover:not-data-popup-open:brightness-96 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 has-data-[icon=inline-end]:pe-3 has-data-[icon=inline-start]:ps-3 aria-disabled:pointer-events-none aria-disabled:cursor-not-allowed aria-disabled:opacity-70 dark:hover:not-data-popup-open:brightness-110 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 				variant === "secondary" &&
-					"bg-default shadow-none hover:bg-default/90 active:bg-default/90",
+					"bg-default hover:bg-default/90 active:bg-default/90 shadow-none",
 				className,
 			)}
 			{...props}
@@ -66,7 +66,7 @@ function SelectTrigger({
 			{children}
 			<SelectPrimitive.Icon
 				render={
-					<ChevronDownIcon className="pointer-events-none size-4 text-muted-foreground transition-transform duration-200 data-popup-open:rotate-180" />
+					<ChevronDownIcon className="text-muted-foreground pointer-events-none size-4 transition-transform duration-200 data-popup-open:rotate-180" />
 				}
 			/>
 		</SelectPrimitive.Trigger>
@@ -101,7 +101,7 @@ function SelectContent({
 					data-slot="select-content"
 					data-align-trigger={alignItemWithTrigger}
 					className={cn(
-						"relative isolate z-50 max-h-(--available-height) w-(--anchor-width) min-w-36 origin-(--transform-origin) overflow-y-auto overflow-x-hidden rounded-3xl border-input bg-popover p-1 text-popover-foreground drop-shadow-xl transition-[opacity,scale,translate] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] data-[side=left]:data-starting-style:translate-x-1 data-[side=right]:data-starting-style:-translate-x-1 data-[side=bottom]:data-starting-style:-translate-y-1 data-[side=top]:data-starting-style:translate-y-1 data-ending-style:scale-[0.95] data-starting-style:scale-[0.95] data-ending-style:opacity-0 data-starting-style:opacity-0 data-[align-trigger=true]:transition-none data-ending-style:duration-100",
+						"border-input bg-popover text-popover-foreground relative isolate z-50 max-h-(--available-height) w-(--anchor-width) min-w-36 origin-(--transform-origin) overflow-x-hidden overflow-y-auto rounded-3xl p-1 drop-shadow-xl transition-[opacity,scale,translate] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] data-ending-style:scale-[0.95] data-ending-style:opacity-0 data-ending-style:duration-100 data-starting-style:scale-[0.95] data-starting-style:opacity-0 data-[align-trigger=true]:transition-none data-[side=bottom]:data-starting-style:-translate-y-1 data-[side=left]:data-starting-style:translate-x-1 data-[side=right]:data-starting-style:-translate-x-1 data-[side=top]:data-starting-style:translate-y-1",
 						className,
 					)}
 					{...props}
@@ -123,7 +123,7 @@ function SelectLabel({
 		<SelectPrimitive.GroupLabel
 			data-slot="select-label"
 			className={cn(
-				"px-3 py-1.5 font-medium text-muted-foreground text-xs data-inset:ps-7",
+				"text-muted-foreground px-3 py-1.5 text-xs font-medium data-inset:ps-7",
 				className,
 			)}
 			{...props}
@@ -140,7 +140,7 @@ function SelectItem({
 		<SelectPrimitive.Item
 			data-slot="select-item"
 			className={cn(
-				"focus-visible:focus-ring relative flex w-full cursor-default select-none items-center gap-2.5 rounded-3xl py-2 ps-3 pe-8 text-sm outline-hidden transition-[box-shadow] hover:bg-accent hover:text-accent-foreground not-data-[variant=destructive]:hover:**:text-accent-foreground data-disabled:pointer-events-none data-disabled:opacity-50 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0 *:[span]:last:flex *:[span]:last:items-center *:[span]:last:gap-2",
+				"focus-visible:focus-ring hover:bg-accent hover:text-accent-foreground not-data-[variant=destructive]:hover:**:text-accent-foreground relative flex w-full cursor-default items-center gap-2.5 rounded-3xl py-2 ps-3 pe-8 text-sm outline-hidden transition-[box-shadow] select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 *:[span]:last:flex *:[span]:last:items-center *:[span]:last:gap-2",
 				className,
 			)}
 			{...props}
@@ -167,7 +167,7 @@ function SelectSeparator({
 		<SelectPrimitive.Separator
 			data-slot="select-separator"
 			className={cn(
-				"pointer-events-none -mx-1 my-1 h-px bg-border/50",
+				"bg-border/50 pointer-events-none -mx-1 my-1 h-px",
 				className,
 			)}
 			{...props}
@@ -183,7 +183,7 @@ function SelectScrollUpButton({
 		<SelectPrimitive.ScrollUpArrow
 			data-slot="select-scroll-up-button"
 			className={cn(
-				"top-0 z-10 flex w-full cursor-default items-center justify-center bg-popover py-1 [&_svg:not([class*='size-'])]:size-4",
+				"bg-popover top-0 z-10 flex w-full cursor-default items-center justify-center py-1 [&_svg:not([class*='size-'])]:size-4",
 				className,
 			)}
 			{...props}
@@ -201,7 +201,7 @@ function SelectScrollDownButton({
 		<SelectPrimitive.ScrollDownArrow
 			data-slot="select-scroll-down-button"
 			className={cn(
-				"bottom-0 z-10 flex w-full cursor-default items-center justify-center bg-popover py-1 [&_svg:not([class*='size-'])]:size-4",
+				"bg-popover bottom-0 z-10 flex w-full cursor-default items-center justify-center py-1 [&_svg:not([class*='size-'])]:size-4",
 				className,
 			)}
 			{...props}

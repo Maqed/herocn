@@ -42,7 +42,7 @@ export function ScrollAreaRtl() {
 		<div lang={language} dir={dir}>
 			<ScrollArea className="h-72 w-50 rounded-xl">
 				<Surface className="px-6 py-4">
-					<h4 className="mb-4 font-medium text-sm leading-none">{t.title}</h4>
+					<h4 className="mb-4 text-sm leading-none font-medium">{t.title}</h4>
 					{tags.map((tag) => (
 						<React.Fragment key={tag}>
 							<div className="text-sm">{tag}</div>

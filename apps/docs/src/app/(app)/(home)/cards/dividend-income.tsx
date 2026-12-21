@@ -99,7 +99,7 @@ export function DividendIncome() {
 								{holding.data.map((item) => (
 									<div
 										key={item.q}
-										className="min-h-1 flex-1 rounded-t-sm bg-chart-2"
+										className="bg-chart-2 min-h-1 flex-1 rounded-t-sm"
 										style={{
 											height: `${(item.value / Math.max(...holding.data.map((point) => point.value))) * 100}%`,
 										}}

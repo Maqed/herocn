@@ -156,7 +156,7 @@ export function LoginForm({
 							</FieldDescription>
 						</FieldGroup>
 					</form>
-					<div className="relative hidden bg-muted md:block">
+					<div className="bg-muted relative hidden md:block">
 						<img
 							src="/placeholder.svg"
 							alt=""

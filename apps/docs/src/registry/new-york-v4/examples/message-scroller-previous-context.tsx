@@ -243,7 +243,7 @@ export default function MessageScrollerPreviousContext() {
 						</form>
 					</CardFooter>
 				</Card>
-				<div className="px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground px-0.5 text-center text-xs">
 					Adjust the slider and send. Observe the previous message peak
 				</div>
 			</div>

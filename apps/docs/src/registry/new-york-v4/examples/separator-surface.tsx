@@ -6,7 +6,7 @@ export default function SeparatorSurface() {
 		<div className="grid w-full gap-3 md:grid-cols-2">
 			<Surface variant="default" className="rounded-3xl p-6">
 				<div className="flex flex-col gap-3">
-					<div className="font-medium text-base">Default</div>
+					<div className="text-base font-medium">Default</div>
 					<Separator />
 					<div className="text-muted-foreground text-sm">
 						Separator on the default surface background.
@@ -15,7 +15,7 @@ export default function SeparatorSurface() {
 			</Surface>
 			<Surface variant="secondary" className="rounded-3xl p-6">
 				<div className="flex flex-col gap-3">
-					<div className="font-medium text-base">Secondary</div>
+					<div className="text-base font-medium">Secondary</div>
 					<Separator />
 					<div className="text-muted-foreground text-sm">
 						Separator on the secondary surface background.
@@ -24,7 +24,7 @@ export default function SeparatorSurface() {
 			</Surface>
 			<Surface variant="tertiary" className="rounded-3xl p-6">
 				<div className="flex flex-col gap-3">
-					<div className="font-medium text-base">Tertiary</div>
+					<div className="text-base font-medium">Tertiary</div>
 					<Separator />
 					<div className="text-muted-foreground text-sm">
 						Separator on the tertiary surface background.
@@ -33,7 +33,7 @@ export default function SeparatorSurface() {
 			</Surface>
 			<Surface variant="transparent" className="rounded-3xl p-6">
 				<div className="flex flex-col gap-3">
-					<div className="font-medium text-base">Transparent</div>
+					<div className="text-base font-medium">Transparent</div>
 					<Separator />
 					<div className="text-muted-foreground text-sm">
 						Separator on a transparent surface (inherits parent).

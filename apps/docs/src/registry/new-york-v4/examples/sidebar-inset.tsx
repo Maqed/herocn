@@ -145,7 +145,7 @@ export default function SidebarInset() {
 								size="lg"
 								className="data-popup-open:bg-sidebar-accent data-popup-open:text-sidebar-accent-foreground"
 							>
-								<div className="flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
+								<div className="bg-sidebar-primary text-sidebar-primary-foreground flex aspect-square size-8 items-center justify-center rounded-lg">
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
 										viewBox="0 0 144 144"
@@ -241,11 +241,11 @@ export default function SidebarInset() {
 				</header>
 				<div className="flex flex-1 flex-col gap-4 p-4 pt-0">
 					<div className="grid auto-rows-min gap-4 md:grid-cols-3">
-						<div className="aspect-video rounded-xl bg-muted/50" />
-						<div className="aspect-video rounded-xl bg-muted/50" />
-						<div className="aspect-video rounded-xl bg-muted/50" />
+						<div className="bg-muted/50 aspect-video rounded-xl" />
+						<div className="bg-muted/50 aspect-video rounded-xl" />
+						<div className="bg-muted/50 aspect-video rounded-xl" />
 					</div>
-					<div className="min-h-[100vh] flex-1 rounded-xl bg-muted/50 md:min-h-min" />
+					<div className="bg-muted/50 min-h-[100vh] flex-1 rounded-xl md:min-h-min" />
 				</div>
 			</SidebarInsetView>
 		</SidebarProvider>

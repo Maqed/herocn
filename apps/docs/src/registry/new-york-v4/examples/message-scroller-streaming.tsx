@@ -232,7 +232,7 @@ export default function MessageScrollerStreaming() {
 						</form>
 					</CardFooter>
 				</Card>
-				<div className="px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground px-0.5 text-center text-xs">
 					Streaming is simulated. `autoScroll` is enabled.
 				</div>
 			</div>

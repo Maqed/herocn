@@ -40,7 +40,7 @@ export function TeamSwitcher({
 					<DropdownMenuTrigger
 						render={<SidebarMenuButton className="w-fit px-1.5" />}
 					>
-						<div className="flex aspect-square size-5 items-center justify-center rounded-md bg-sidebar-primary text-sidebar-primary-foreground">
+						<div className="bg-sidebar-primary text-sidebar-primary-foreground flex aspect-square size-5 items-center justify-center rounded-md">
 							{activeTeam.logo}
 						</div>
 						<span className="truncate font-medium">{activeTeam.name}</span>
@@ -68,10 +68,10 @@ export function TeamSwitcher({
 						<DropdownMenuSeparator />
 						<DropdownMenuGroup>
 							<DropdownMenuItem className="gap-2 p-2">
-								<div className="flex size-6 items-center justify-center rounded-md border bg-background">
+								<div className="bg-background flex size-6 items-center justify-center rounded-md border">
 									<PlusIcon className="size-4" />
 								</div>
-								<div className="font-medium text-muted-foreground">
+								<div className="text-muted-foreground font-medium">
 									Add team
 								</div>
 							</DropdownMenuItem>

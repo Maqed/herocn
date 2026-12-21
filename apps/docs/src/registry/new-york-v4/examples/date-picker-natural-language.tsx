@@ -94,7 +94,7 @@ export default function DatePickerNaturalLanguage() {
 					</Popover>
 				</InputGroupAddon>
 			</InputGroup>
-			<div className="px-1 text-muted-foreground text-sm">
+			<div className="text-muted-foreground px-1 text-sm">
 				Your post will be published on{" "}
 				<span className="font-medium">{formatDate(date)}</span>.
 			</div>

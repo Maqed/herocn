@@ -12,7 +12,7 @@ import {
 
 export default function EmptyBackground() {
 	return (
-		<Empty className="h-full bg-muted/30">
+		<Empty className="bg-muted/30 h-full">
 			<EmptyHeader>
 				<EmptyMedia variant="icon">
 					<Bell />

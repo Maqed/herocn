@@ -231,7 +231,7 @@ export default function MessageScrollerDemo() {
 						</form>
 					</CardFooter>
 				</Card>
-				<div className="px-0.5 text-center text-muted-foreground text-xs">
+				<div className="text-muted-foreground px-0.5 text-center text-xs">
 					Demo is read only. Press send to send messages.
 				</div>
 			</div>

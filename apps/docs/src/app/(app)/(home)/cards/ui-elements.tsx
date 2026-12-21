@@ -102,17 +102,17 @@ export function UIElements() {
 					</div>
 					<Switch
 						defaultChecked
-						className="flex 4xl:hidden"
+						className="4xl:hidden flex"
 						aria-label="Enable compact notifications"
 					/>
 				</div>
 				<div className="flex items-center gap-4">
 					<AlertDialog>
 						<AlertDialogTrigger render={<Button variant="outline" />}>
-							<span className="hidden md:flex style-sera:md:hidden">
+							<span className="style-sera:md:hidden hidden md:flex">
 								Alert Dialog
 							</span>
-							<span className="flex style-sera:md:flex md:hidden">Dialog</span>
+							<span className="style-sera:md:flex flex md:hidden">Dialog</span>
 						</AlertDialogTrigger>
 						<AlertDialogContent size="sm" className="theme-neutral">
 							<AlertDialogHeader>

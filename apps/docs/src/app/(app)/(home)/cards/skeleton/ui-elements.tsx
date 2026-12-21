@@ -29,15 +29,15 @@ export function UIElements() {
 						<Skeleton className="size-4 rounded-sm" />
 						<Skeleton className="4xl:block hidden size-4 rounded-sm" />
 					</div>
-					<Skeleton className="ml-auto 4xl:hidden h-5 w-9 rounded-full" />
+					<Skeleton className="4xl:hidden ml-auto h-5 w-9 rounded-full" />
 				</div>
 				<div className="flex items-center gap-4">
 					<Skeleton className="h-9 w-24 rounded-lg" />
 					<div className="flex">
-						<Skeleton className="h-9 w-28 rounded-r-none rounded-l-lg" />
-						<Skeleton className="ml-px h-9 w-9 rounded-r-lg rounded-l-none" />
+						<Skeleton className="h-9 w-28 rounded-l-lg rounded-r-none" />
+						<Skeleton className="ml-px h-9 w-9 rounded-l-none rounded-r-lg" />
 					</div>
-					<Skeleton className="ml-auto 4xl:block hidden h-5 w-9 rounded-full" />
+					<Skeleton className="4xl:block ml-auto hidden h-5 w-9 rounded-full" />
 				</div>
 			</CardContent>
 		</Card>

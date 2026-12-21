@@ -18,7 +18,7 @@ function Table({
 			data-variant={variant}
 			className={cn(
 				"group/table no-scrollbar relative w-full overflow-x-auto",
-				variant === "primary" && "rounded-3xl bg-surface-secondary p-1",
+				variant === "primary" && "bg-surface-secondary rounded-3xl p-1",
 				containerClassName,
 			)}
 		>
@@ -63,7 +63,7 @@ function TableFooter({ className, ...props }: React.ComponentProps<"tfoot">) {
 		<tfoot
 			data-slot="table-footer"
 			className={cn(
-				"[&_tr]:[&_td]:!bg-transparent font-medium group-data-[variant=secondary]/table:border-border/50 group-data-[variant=secondary]/table:border-t [&>tr]:last:border-b-0",
+				"group-data-[variant=secondary]/table:border-border/50 font-medium group-data-[variant=secondary]/table:border-t [&_tr]:[&_td]:!bg-transparent [&>tr]:last:border-b-0",
 				className,
 			)}
 			{...props}
@@ -76,7 +76,7 @@ function TableRow({ className, ...props }: React.ComponentProps<"tr">) {
 		<tr
 			data-slot="table-row"
 			className={cn(
-				"border-border/50 border-b transition-colors data-[state=selected]:[&_td]:bg-surface/10",
+				"border-border/50 data-[state=selected]:[&_td]:bg-surface/10 border-b transition-colors",
 				"group-data-[variant=primary]/table:hover:[&_td]:bg-surface/40",
 				"group-data-[variant=secondary]/table:hover:[&_td]:bg-default/50",
 				className,
@@ -91,8 +91,8 @@ function TableHead({ className, ...props }: React.ComponentProps<"th">) {
 		<th
 			data-slot="table-head"
 			className={cn(
-				"relative px-4 py-2.5 text-start font-medium text-muted-foreground text-xs after:pointer-events-none after:absolute after:end-0 after:top-1/2 after:h-4 after:w-px after:-translate-y-1/2 after:rounded-sm after:bg-border/50 after:content-['']",
-				"group-data-[variant=secondary]/table:bg-surface-secondary group-data-[variant=secondary]/table:last:rounded-e-xl group-data-[variant=secondary]/table:first:rounded-s-xl",
+				"text-muted-foreground after:bg-border/50 relative px-4 py-2.5 text-start text-xs font-medium after:pointer-events-none after:absolute after:end-0 after:top-1/2 after:h-4 after:w-px after:-translate-y-1/2 after:rounded-sm after:content-['']",
+				"group-data-[variant=secondary]/table:bg-surface-secondary group-data-[variant=secondary]/table:first:rounded-s-xl group-data-[variant=secondary]/table:last:rounded-e-xl",
 				"[&:has([role=checkbox])]:pe-0",
 				className,
 			)}
@@ -106,7 +106,7 @@ function TableCell({ className, ...props }: React.ComponentProps<"td">) {
 		<td
 			data-slot="table-cell"
 			className={cn(
-				"px-4 py-3 align-middle text-foreground text-sm",
+				"text-foreground px-4 py-3 align-middle text-sm",
 				"group-data-[variant=primary]/table:bg-surface",
 				"[&:has([role=checkbox])]:pe-0",
 				className,
@@ -123,7 +123,7 @@ function TableCaption({
 	return (
 		<caption
 			data-slot="table-caption"
-			className={cn("my-1.5 text-muted-foreground text-sm", className)}
+			className={cn("text-muted-foreground my-1.5 text-sm", className)}
 			{...props}
 		/>
 	);

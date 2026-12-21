@@ -20,7 +20,7 @@ function BreadcrumbList({ className, ...props }: React.ComponentProps<"ol">) {
 		<ol
 			data-slot="breadcrumb-list"
 			className={cn(
-				"wrap-break-word flex flex-wrap items-center gap-1 text-muted-foreground text-sm",
+				"text-muted-foreground flex flex-wrap items-center gap-1 text-sm wrap-break-word",
 				className,
 			)}
 			{...props}
@@ -48,7 +48,7 @@ function BreadcrumbLink({
 		props: mergeProps<"a">(
 			{
 				className: cn(
-					"focus-visible:focus-ring rounded-3xl font-medium no-underline outline-none transition hover:underline hover:underline-offset-4",
+					"focus-visible:focus-ring rounded-3xl font-medium no-underline transition outline-none hover:underline hover:underline-offset-4",
 					className,
 				),
 			},
@@ -68,7 +68,7 @@ function BreadcrumbPage({ className, ...props }: React.ComponentProps<"span">) {
 			role="link"
 			aria-disabled="true"
 			aria-current="page"
-			className={cn("font-medium text-foreground", className)}
+			className={cn("text-foreground font-medium", className)}
 			{...props}
 		/>
 	);

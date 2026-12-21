@@ -46,7 +46,7 @@ export function AccountAccess() {
 							</FieldLabel>
 							<a
 								href="#"
-								className="font-medium text-muted-foreground text-xs uppercase tracking-wider hover:text-foreground"
+								className="text-muted-foreground hover:text-foreground text-xs font-medium tracking-wider uppercase"
 							>
 								Forgot?
 							</a>

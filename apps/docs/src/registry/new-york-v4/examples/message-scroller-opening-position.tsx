@@ -107,7 +107,7 @@ export default function MessageScrollerOpeningPosition() {
 					</Tabs>
 				</CardFooter>
 			</Card>
-			<div className="mx-auto max-w-sm px-0.5 text-center text-muted-foreground text-xs">
+			<div className="text-muted-foreground mx-auto max-w-sm px-0.5 text-center text-xs">
 				Toggle the defaultScrollPosition to see where the transcript starts when
 				you open the thread
 			</div>

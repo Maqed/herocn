@@ -14,8 +14,8 @@ const frameworks = ["Next.js", "SvelteKit", "Nuxt.js", "Remix", "Astro"];
 export default function ComboboxSurface() {
 	return (
 		<Surface className="w-full max-w-sm rounded-3xl border p-4">
-			<h4 className="font-medium text-sm">Framework</h4>
-			<p className="mt-1 text-muted-foreground text-sm">
+			<h4 className="text-sm font-medium">Framework</h4>
+			<p className="text-muted-foreground mt-1 text-sm">
 				Select your preferred framework.
 			</p>
 			<div className="mt-4">

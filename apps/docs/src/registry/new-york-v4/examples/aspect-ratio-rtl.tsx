@@ -32,14 +32,14 @@ export default function AspectRatioRtl() {
 
 	return (
 		<figure className="w-full max-w-sm" lang={language} dir={dir}>
-			<AspectRatio ratio={16 / 9} className="rounded-lg bg-muted">
+			<AspectRatio ratio={16 / 9} className="bg-muted rounded-lg">
 				<img
 					src="https://avatar.vercel.sh/shadcn1"
 					alt="Landscape"
 					className="size-full rounded-lg object-cover"
 				/>
 			</AspectRatio>
-			<figcaption className="mt-2 text-center text-muted-foreground text-sm">
+			<figcaption className="text-muted-foreground mt-2 text-center text-sm">
 				{t.caption}
 			</figcaption>
 		</figure>

@@ -49,7 +49,7 @@ export function CollapsibleRtl() {
 	return (
 		<Card className="mx-auto w-full max-w-sm" lang={language} dir={dir}>
 			<CardContent>
-				<Collapsible className="rounded-md data-open:bg-muted">
+				<Collapsible className="data-open:bg-muted rounded-md">
 					<CollapsibleTrigger
 						render={<Button variant="ghost" className="w-full" />}
 					>

@@ -43,13 +43,13 @@ export function SurfaceRtl() {
 		<div className="grid w-full gap-3 md:grid-cols-2" lang={language} dir={dir}>
 			<Surface className="rounded-3xl border p-6">
 				<h4 className="font-medium">{t.cardTitle}</h4>
-				<p className="mt-1 text-muted-foreground text-sm">
+				<p className="text-muted-foreground mt-1 text-sm">
 					{t.cardDescription}
 				</p>
 			</Surface>
 			<Surface variant="secondary" className="rounded-3xl border p-6">
 				<h4 className="font-medium">{t.nestedTitle}</h4>
-				<p className="mt-1 text-muted-foreground text-sm">
+				<p className="text-muted-foreground mt-1 text-sm">
 					{t.nestedDescription}
 				</p>
 			</Surface>
